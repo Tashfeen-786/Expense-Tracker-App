@@ -1,0 +1,33 @@
+# Expense Tracker App using Data Science
+# Python 3.12 recommended (tested on 3.12/3.13)
+#
+# Install:
+#     pip install -r requirements.txt
+#
+# Core data processing
+pandas>=2.0
+numpy>=1.26
+
+# Database (sqlite3 ships with Python - nothing to install)
+
+# Web application
+streamlit>=1.36
+
+# Interactive charts
+plotly>=5.20
+
+# Static EDA charts
+matplotlib>=3.8
+seaborn>=0.13
+
+# Excel import/export
+openpyxl>=3.1
+
+# PDF report generation
+reportlab>=4.0
+
+# Testing
+pytest>=8.0
+
+# Optional: automated screenshots of the running app (see scripts/take_screenshots.py)
+# playwright>=1.45

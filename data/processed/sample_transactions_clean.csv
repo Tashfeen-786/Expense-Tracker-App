@@ -1,0 +1,656 @@
+date,description,category,amount,transaction_type,payment_method,notes,year,month,month_name,year_month,weekday,day_of_month,is_income,is_expense,signed_amount
+2025-07-02,Spotify subscription,Subscriptions,124.1,Expense,Credit Card,,2025,7,Jul,2025-07,Wednesday,2,0,1,-124.1
+2025-03-30,Toiletries,Personal Care,400.27,Expense,UPI,,2025,3,Mar,2025-03,Sunday,30,0,1,-400.27
+2025-10-21,Milk and essentials,Groceries,1492.91,Expense,Cash,,2025,10,Oct,2025-10,Tuesday,21,0,1,-1492.91
+2025-10-26,Netflix subscription,Subscriptions,192.89,Expense,Credit Card,,2025,10,Oct,2025-10,Sunday,26,0,1,-192.89
+2025-06-16,Cafe visit,Food,129.1,Expense,Cash,,2025,6,Jun,2025-06,Monday,16,0,1,-129.1
+2025-07-08,Netflix subscription,Subscriptions,689.64,Expense,Credit Card,,2025,7,Jul,2025-07,Tuesday,8,0,1,-689.64
+2025-06-22,Bowling with friends,Entertainment,1388.9,Expense,Credit Card,,2025,6,Jun,2025-06,Sunday,22,0,1,-1388.9
+2025-04-14,Parking fee,Transport,334.98,Expense,UPI,,2025,4,Apr,2025-04,Monday,14,0,1,-334.98
+2025-10-11,Online course,Education,1959.6,Expense,Credit Card,,2025,10,Oct,2025-10,Saturday,11,0,1,-1959.6
+2025-02-02,Amusement park entry,Entertainment,1019.42,Expense,Credit Card,,2025,2,Feb,2025-02,Sunday,2,0,1,-1019.42
+2025-02-27,Parking fee,Transport,266.35,Expense,UPI,,2025,2,Feb,2025-02,Thursday,27,0,1,-266.35
+2025-05-25,Certification exam fee,Education,884.24,Expense,Bank Transfer,,2025,5,May,2025-05,Sunday,25,0,1,-884.24
+2025-07-26,Internet bill,Bills,1627.63,Expense,UPI,,2025,7,Jul,2025-07,Saturday,26,0,1,-1627.63
+2025-05-01,Monthly salary,Salary,67560.0,Income,Bank Transfer,Employer salary credit,2025,5,May,2025-05,Thursday,1,1,0,67560.0
+2025-04-02,Netflix subscription,Subscriptions,278.48,Expense,Credit Card,,2025,4,Apr,2025-04,Wednesday,2,0,1,-278.48
+2025-02-08,Restaurant dinner,Food,803.87,Expense,UPI,,2025,2,Feb,2025-02,Saturday,8,0,1,-803.87
+2025-02-01,Monthly salary,Salary,68055.0,Income,Bank Transfer,Employer salary credit,2025,2,Feb,2025-02,Saturday,1,1,0,68055.0
+2025-12-20,Weekend brunch,Food,1156.26,Expense,UPI,,2025,12,Dec,2025-12,Saturday,20,0,1,-1156.26
+2025-06-04,Parking fee,Transport,381.64,Expense,Cash,,2025,6,Jun,2025-06,Wednesday,4,0,1,-381.64
+2025-03-05,Online course,Education,2418.74,Expense,Credit Card,,2025,3,Mar,2025-03,Wednesday,5,0,1,-2418.74
+2025-03-09,Vegetables and fruits,Groceries,1709.55,Expense,UPI,,2025,3,Mar,2025-03,Sunday,9,0,1,-1709.55
+2025-12-04,Bus ticket,Transport,416.21,Expense,UPI,,2025,12,Dec,2025-12,Thursday,4,0,1,-416.21
+2025-07-10,Cloud storage subscription,Subscriptions,673.92,Expense,Credit Card,,2025,7,Jul,2025-07,Thursday,10,0,1,-673.92
+2025-07-19,Restaurant dinner,Food,737.59,Expense,UPI,,2025,7,Jul,2025-07,Saturday,19,0,1,-737.59
+2025-12-18,Electronics purchase,Shopping,3638.49,Expense,Credit Card,,2025,12,Dec,2025-12,Thursday,18,0,1,-3638.49
+2025-12-17,Gift purchase,Shopping,5376.39,Expense,UPI,,2025,12,Dec,2025-12,Wednesday,17,0,1,-5376.39
+2025-05-31,Bowling with friends,Entertainment,825.33,Expense,Credit Card,,2025,5,May,2025-05,Saturday,31,0,1,-825.33
+2025-10-20,Gaming top-up,Entertainment,1443.49,Expense,Credit Card,,2025,10,Oct,2025-10,Monday,20,0,1,-1443.49
+2025-02-21,Cab ride,Transport,71.3,Expense,UPI,,2025,2,Feb,2025-02,Friday,21,0,1,-71.3
+2025-10-20,Restaurant dinner,Food,204.24,Expense,Credit Card,,2025,10,Oct,2025-10,Monday,20,0,1,-204.24
+2025-11-22,Metro recharge,Transport,202.08,Expense,Cash,,2025,11,Nov,2025-11,Saturday,22,0,1,-202.08
+2025-09-26,Spotify subscription,Subscriptions,751.87,Expense,Credit Card,,2025,9,Sep,2025-09,Friday,26,0,1,-751.87
+2025-03-04,Cab ride,Transport,419.65,Expense,UPI,,2025,3,Mar,2025-03,Tuesday,4,0,1,-419.65
+2025-03-21,Parking fee,Transport,65.27,Expense,Cash,,2025,3,Mar,2025-03,Friday,21,0,1,-65.27
+2025-02-18,Gym membership,Personal Care,456.43,Expense,UPI,,2025,2,Feb,2025-02,Tuesday,18,0,1,-456.43
+2025-02-16,Parking fee,Transport,78.26,Expense,UPI,,2025,2,Feb,2025-02,Sunday,16,0,1,-78.26
+2025-06-16,Auto fare,Transport,394.8,Expense,UPI,,2025,6,Jun,2025-06,Monday,16,0,1,-394.8
+2025-01-24,Office canteen,Food,244.26,Expense,Cash,,2025,1,Jan,2025-01,Friday,24,0,1,-244.26
+2025-11-25,Doctor consultation,Healthcare,1630.78,Expense,Cash,,2025,11,Nov,2025-11,Tuesday,25,0,1,-1630.78
+2025-06-10,Workshop registration,Education,2733.59,Expense,UPI,,2025,6,Jun,2025-06,Tuesday,10,0,1,-2733.59
+2025-01-22,Metro recharge,Transport,204.0,Expense,UPI,,2025,1,Jan,2025-01,Wednesday,22,0,1,-204.0
+2025-11-23,Parking fee,Transport,142.26,Expense,UPI,,2025,11,Nov,2025-11,Sunday,23,0,1,-142.26
+2025-08-17,Cab ride,Transport,40.37,Expense,UPI,,2025,8,Aug,2025-08,Sunday,17,0,1,-40.37
+2025-09-11,Amusement park entry,Entertainment,1375.86,Expense,UPI,,2025,9,Sep,2025-09,Thursday,11,0,1,-1375.86
+2025-12-06,Cab ride,Transport,246.05,Expense,UPI,,2025,12,Dec,2025-12,Saturday,6,0,1,-246.05
+2025-03-17,Lunch order,Food,703.45,Expense,UPI,,2025,3,Mar,2025-03,Monday,17,0,1,-703.45
+2025-02-14,Freelance project payment,Freelance,12297.0,Income,Bank Transfer,,2025,2,Feb,2025-02,Friday,14,1,0,12297.0
+2025-05-23,Amusement park entry,Entertainment,693.38,Expense,UPI,,2025,5,May,2025-05,Friday,23,0,1,-693.38
+2025-12-29,Grocery shopping,Groceries,1503.56,Expense,Debit Card,,2025,12,Dec,2025-12,Monday,29,0,1,-1503.56
+2025-07-05,Parking fee,Transport,140.57,Expense,UPI,,2025,7,Jul,2025-07,Saturday,5,0,1,-140.57
+2025-02-05,Bus ticket,Transport,406.83,Expense,Cash,,2025,2,Feb,2025-02,Wednesday,5,0,1,-406.83
+2025-11-01,Gift purchase,Shopping,3645.7,Expense,Debit Card,,2025,11,Nov,2025-11,Saturday,1,0,1,-3645.7
+2025-02-13,Auto fare,Transport,343.7,Expense,Cash,,2025,2,Feb,2025-02,Thursday,13,0,1,-343.7
+2025-12-08,Gaming top-up,Entertainment,336.59,Expense,UPI,,2025,12,Dec,2025-12,Monday,8,0,1,-336.59
+2025-11-04,Spotify subscription,Subscriptions,480.5,Expense,Credit Card,,2025,11,Nov,2025-11,Tuesday,4,0,1,-480.5
+2025-07-24,Office canteen,Food,507.93,Expense,UPI,,2025,7,Jul,2025-07,Thursday,24,0,1,-507.93
+2025-07-19,Parking fee,Transport,203.14,Expense,Cash,,2025,7,Jul,2025-07,Saturday,19,0,1,-203.14
+2025-04-15,Food delivery,Food,229.99,Expense,UPI,,2025,4,Apr,2025-04,Tuesday,15,0,1,-229.99
+2025-04-25,Monthly provisions,Groceries,1298.57,Expense,Cash,,2025,4,Apr,2025-04,Friday,25,0,1,-1298.57
+2025-03-16,Office canteen,Food,184.03,Expense,UPI,,2025,3,Mar,2025-03,Sunday,16,0,1,-184.03
+2025-01-27,House rent,Rent,14641.27,Expense,Bank Transfer,,2025,1,Jan,2025-01,Monday,27,0,1,-14641.27
+2025-04-26,Vegetables and fruits,Groceries,2053.96,Expense,UPI,,2025,4,Apr,2025-04,Saturday,26,0,1,-2053.96
+2025-10-04,Grocery shopping,Groceries,993.62,Expense,UPI,,2025,10,Oct,2025-10,Saturday,4,0,1,-993.62
+2025-12-01,Parking fee,Transport,38.47,Expense,UPI,,2025,12,Dec,2025-12,Monday,1,0,1,-38.47
+2025-06-18,Cab ride,Transport,401.67,Expense,UPI,,2025,6,Jun,2025-06,Wednesday,18,0,1,-401.67
+2025-02-07,Milk and essentials,Groceries,1997.97,Expense,UPI,,2025,2,Feb,2025-02,Friday,7,0,1,-1997.97
+2025-03-25,Cab ride,Transport,73.13,Expense,Cash,,2025,3,Mar,2025-03,Tuesday,25,0,1,-73.13
+2025-01-05,Auto fare,Transport,225.41,Expense,UPI,,2025,1,Jan,2025-01,Sunday,5,0,1,-225.41
+2025-02-19,Weekend brunch,Food,208.94,Expense,UPI,,2025,2,Feb,2025-02,Wednesday,19,0,1,-208.94
+2025-06-22,Metro recharge,Transport,402.41,Expense,UPI,,2025,6,Jun,2025-06,Sunday,22,0,1,-402.41
+2025-09-06,Spotify subscription,Subscriptions,364.89,Expense,Credit Card,,2025,9,Sep,2025-09,Saturday,6,0,1,-364.89
+2025-01-14,Spotify subscription,Subscriptions,514.12,Expense,Credit Card,,2025,1,Jan,2025-01,Tuesday,14,0,1,-514.12
+2025-02-20,Late night snacks,Food,544.22,Expense,UPI,,2025,2,Feb,2025-02,Thursday,20,0,1,-544.22
+2025-07-28,Street food,Food,414.29,Expense,Cash,,2025,7,Jul,2025-07,Monday,28,0,1,-414.29
+2025-04-19,Metro recharge,Transport,47.41,Expense,UPI,,2025,4,Apr,2025-04,Saturday,19,0,1,-47.41
+2025-10-25,Bowling with friends,Entertainment,834.52,Expense,UPI,,2025,10,Oct,2025-10,Saturday,25,0,1,-834.52
+2025-06-29,Mobile recharge,Bills,802.4,Expense,Bank Transfer,,2025,6,Jun,2025-06,Sunday,29,0,1,-802.4
+2025-09-30,Parking fee,Transport,61.49,Expense,UPI,,2025,9,Sep,2025-09,Tuesday,30,0,1,-61.49
+2025-04-07,Office canteen,Food,503.31,Expense,UPI,,2025,4,Apr,2025-04,Monday,7,0,1,-503.31
+2025-11-17,Lunch order,Food,328.39,Expense,UPI,,2025,11,Nov,2025-11,Monday,17,0,1,-328.39
+2025-02-06,Restaurant dinner,Food,557.55,Expense,Credit Card,,2025,2,Feb,2025-02,Thursday,6,0,1,-557.55
+2025-12-08,Parking fee,Transport,201.53,Expense,Cash,,2025,12,Dec,2025-12,Monday,8,0,1,-201.53
+2025-01-09,Online course,Education,1628.95,Expense,Bank Transfer,,2025,1,Jan,2025-01,Thursday,9,0,1,-1628.95
+2025-03-01,Movie tickets,Entertainment,1055.16,Expense,Credit Card,,2025,3,Mar,2025-03,Saturday,1,0,1,-1055.16
+2025-08-01,Monthly salary,Salary,72164.0,Income,Bank Transfer,Employer salary credit,2025,8,Aug,2025-08,Friday,1,1,0,72164.0
+2025-01-24,Electronics purchase,Shopping,2679.84,Expense,Credit Card,,2025,1,Jan,2025-01,Friday,24,0,1,-2679.84
+2025-10-02,Gift purchase,Shopping,6704.98,Expense,Credit Card,,2025,10,Oct,2025-10,Thursday,2,0,1,-6704.98
+2025-06-23,Mobile recharge,Bills,2786.81,Expense,UPI,,2025,6,Jun,2025-06,Monday,23,0,1,-2786.81
+2025-01-08,Milk and essentials,Groceries,1375.98,Expense,UPI,,2025,1,Jan,2025-01,Wednesday,8,0,1,-1375.98
+2025-12-14,Metro recharge,Transport,79.62,Expense,Cash,,2025,12,Dec,2025-12,Sunday,14,0,1,-79.62
+2025-04-26,Spotify subscription,Subscriptions,621.81,Expense,Credit Card,,2025,4,Apr,2025-04,Saturday,26,0,1,-621.81
+2025-12-31,Train tickets,Travel,6412.47,Expense,Credit Card,,2025,12,Dec,2025-12,Wednesday,31,0,1,-6412.47
+2025-03-26,Metro recharge,Transport,145.19,Expense,UPI,,2025,3,Mar,2025-03,Wednesday,26,0,1,-145.19
+2025-07-23,Lunch order,Food,650.11,Expense,Cash,,2025,7,Jul,2025-07,Wednesday,23,0,1,-650.11
+2025-06-01,Online course,Education,952.99,Expense,Bank Transfer,,2025,6,Jun,2025-06,Sunday,1,0,1,-952.99
+2025-12-08,Auto fare,Transport,266.56,Expense,UPI,,2025,12,Dec,2025-12,Monday,8,0,1,-266.56
+2025-02-06,Gift purchase,Shopping,899.38,Expense,Credit Card,,2025,2,Feb,2025-02,Thursday,6,0,1,-899.38
+2025-09-09,Footwear,Shopping,5007.02,Expense,Credit Card,,2025,9,Sep,2025-09,Tuesday,9,0,1,-5007.02
+2025-06-27,Restaurant dinner,Food,396.71,Expense,UPI,,2025,6,Jun,2025-06,Friday,27,0,1,-396.71
+2025-11-24,Fuel top-up,Transport,404.64,Expense,Cash,,2025,11,Nov,2025-11,Monday,24,0,1,-404.64
+2025-12-02,Metro recharge,Transport,204.05,Expense,Cash,,2025,12,Dec,2025-12,Tuesday,2,0,1,-204.05
+2025-12-15,Movie tickets,Entertainment,1074.89,Expense,UPI,,2025,12,Dec,2025-12,Monday,15,0,1,-1074.89
+2025-09-18,Cloud storage subscription,Subscriptions,171.66,Expense,Credit Card,,2025,9,Sep,2025-09,Thursday,18,0,1,-171.66
+2025-01-25,Movie tickets,Entertainment,770.45,Expense,UPI,,2025,1,Jan,2025-01,Saturday,25,0,1,-770.45
+2025-04-19,Bus ticket,Transport,387.76,Expense,UPI,,2025,4,Apr,2025-04,Saturday,19,0,1,-387.76
+2025-03-25,Grocery shopping,Groceries,1335.54,Expense,Debit Card,,2025,3,Mar,2025-03,Tuesday,25,0,1,-1335.54
+2025-12-29,Weekend brunch,Food,696.38,Expense,UPI,,2025,12,Dec,2025-12,Monday,29,0,1,-696.38
+2025-02-06,House rent,Rent,14975.71,Expense,Bank Transfer,,2025,2,Feb,2025-02,Thursday,6,0,1,-14975.71
+2025-06-11,Concert pass,Entertainment,933.81,Expense,UPI,,2025,6,Jun,2025-06,Wednesday,11,0,1,-933.81
+2025-10-29,Parking fee,Transport,292.02,Expense,UPI,,2025,10,Oct,2025-10,Wednesday,29,0,1,-292.02
+2025-06-26,Restaurant dinner,Food,702.61,Expense,UPI,,2025,6,Jun,2025-06,Thursday,26,0,1,-702.61
+2025-03-14,Fuel top-up,Transport,147.75,Expense,Cash,,2025,3,Mar,2025-03,Friday,14,0,1,-147.75
+2025-04-26,Repair work,Other,1496.61,Expense,UPI,,2025,4,Apr,2025-04,Saturday,26,0,1,-1496.61
+2025-05-01,Cooking gas cylinder,Bills,885.35,Expense,UPI,,2025,5,May,2025-05,Thursday,1,0,1,-885.35
+2025-01-07,Cab ride,Transport,189.33,Expense,Cash,,2025,1,Jan,2025-01,Tuesday,7,0,1,-189.33
+2025-04-12,Amusement park entry,Entertainment,249.15,Expense,UPI,,2025,4,Apr,2025-04,Saturday,12,0,1,-249.15
+2025-06-23,Bus ticket,Transport,359.86,Expense,UPI,,2025,6,Jun,2025-06,Monday,23,0,1,-359.86
+2025-04-24,Cooking gas cylinder,Bills,1793.3,Expense,Debit Card,,2025,4,Apr,2025-04,Thursday,24,0,1,-1793.3
+2025-09-29,Office canteen,Food,148.14,Expense,UPI,,2025,9,Sep,2025-09,Monday,29,0,1,-148.14
+2025-10-20,Milk and essentials,Groceries,1160.01,Expense,UPI,,2025,10,Oct,2025-10,Monday,20,0,1,-1160.01
+2025-03-22,Milk and essentials,Groceries,1942.33,Expense,UPI,,2025,3,Mar,2025-03,Saturday,22,0,1,-1942.33
+2025-06-05,Office canteen,Food,821.93,Expense,UPI,,2025,6,Jun,2025-06,Thursday,5,0,1,-821.93
+2025-02-04,Auto fare,Transport,190.9,Expense,UPI,,2025,2,Feb,2025-02,Tuesday,4,0,1,-190.9
+2025-01-04,Gym membership,Personal Care,923.08,Expense,Cash,,2025,1,Jan,2025-01,Saturday,4,0,1,-923.08
+2025-09-19,Parking fee,Transport,45.64,Expense,UPI,,2025,9,Sep,2025-09,Friday,19,0,1,-45.64
+2025-11-05,Lunch order,Food,1046.98,Expense,UPI,,2025,11,Nov,2025-11,Wednesday,5,0,1,-1046.98
+2025-10-01,Repair work,Other,1267.77,Expense,Cash,,2025,10,Oct,2025-10,Wednesday,1,0,1,-1267.77
+2025-11-10,Bus ticket,Transport,271.38,Expense,Cash,,2025,11,Nov,2025-11,Monday,10,0,1,-271.38
+2025-04-26,Netflix subscription,Subscriptions,122.06,Expense,Credit Card,,2025,4,Apr,2025-04,Saturday,26,0,1,-122.06
+2025-01-25,Metro recharge,Transport,289.29,Expense,Cash,,2025,1,Jan,2025-01,Saturday,25,0,1,-289.29
+2025-05-14,Office canteen,Food,213.82,Expense,Credit Card,,2025,5,May,2025-05,Wednesday,14,0,1,-213.82
+2025-08-12,Electricity bill,Bills,868.46,Expense,UPI,,2025,8,Aug,2025-08,Tuesday,12,0,1,-868.46
+2025-12-30,Lunch order,Food,650.94,Expense,UPI,,2025,12,Dec,2025-12,Tuesday,30,0,1,-650.94
+2025-02-01,Monthly provisions,Groceries,934.47,Expense,Debit Card,,2025,2,Feb,2025-02,Saturday,1,0,1,-934.47
+2025-03-20,Gift purchase,Shopping,3889.64,Expense,Credit Card,,2025,3,Mar,2025-03,Thursday,20,0,1,-3889.64
+2025-07-27,Fuel top-up,Transport,155.66,Expense,UPI,,2025,7,Jul,2025-07,Sunday,27,0,1,-155.66
+2025-01-03,Fuel top-up,Transport,311.72,Expense,UPI,,2025,1,Jan,2025-01,Friday,3,0,1,-311.72
+2025-04-16,Monthly provisions,Groceries,1148.12,Expense,UPI,,2025,4,Apr,2025-04,Wednesday,16,0,1,-1148.12
+2025-06-25,Skincare products,Personal Care,1002.86,Expense,UPI,,2025,6,Jun,2025-06,Wednesday,25,0,1,-1002.86
+2025-04-11,Certification exam fee,Education,2789.37,Expense,Credit Card,,2025,4,Apr,2025-04,Friday,11,0,1,-2789.37
+2025-12-27,Gym membership,Personal Care,427.95,Expense,Cash,,2025,12,Dec,2025-12,Saturday,27,0,1,-427.95
+2025-08-11,Electronics purchase,Shopping,708.28,Expense,UPI,,2025,8,Aug,2025-08,Monday,11,0,1,-708.28
+2025-04-10,Late night snacks,Food,622.0,Expense,Cash,,2025,4,Apr,2025-04,Thursday,10,0,1,-622.0
+2025-09-20,Weekend brunch,Food,158.38,Expense,UPI,,2025,9,Sep,2025-09,Saturday,20,0,1,-158.38
+2025-11-16,Cab ride,Transport,320.46,Expense,Cash,,2025,11,Nov,2025-11,Sunday,16,0,1,-320.46
+2025-09-05,Fuel top-up,Transport,290.65,Expense,UPI,,2025,9,Sep,2025-09,Friday,5,0,1,-290.65
+2025-07-13,Cafe visit,Food,592.36,Expense,UPI,,2025,7,Jul,2025-07,Sunday,13,0,1,-592.36
+2025-11-07,Food delivery,Food,185.26,Expense,UPI,,2025,11,Nov,2025-11,Friday,7,0,1,-185.26
+2025-12-01,Restaurant dinner,Food,777.33,Expense,UPI,,2025,12,Dec,2025-12,Monday,1,0,1,-777.33
+2025-04-21,Movie tickets,Entertainment,1192.83,Expense,Credit Card,,2025,4,Apr,2025-04,Monday,21,0,1,-1192.83
+2025-12-15,Fuel top-up,Transport,58.0,Expense,Cash,,2025,12,Dec,2025-12,Monday,15,0,1,-58.0
+2025-12-24,Restaurant dinner,Food,674.2,Expense,UPI,,2025,12,Dec,2025-12,Wednesday,24,0,1,-674.2
+2025-11-15,Stationery,Other,337.6,Expense,UPI,,2025,11,Nov,2025-11,Saturday,15,0,1,-337.6
+2025-08-10,Footwear,Shopping,1321.64,Expense,Credit Card,,2025,8,Aug,2025-08,Sunday,10,0,1,-1321.64
+2025-10-10,Food delivery,Food,775.88,Expense,Cash,,2025,10,Oct,2025-10,Friday,10,0,1,-775.88
+2025-10-24,Street food,Food,668.91,Expense,UPI,,2025,10,Oct,2025-10,Friday,24,0,1,-668.91
+2025-08-21,Restaurant dinner,Food,720.88,Expense,UPI,,2025,8,Aug,2025-08,Thursday,21,0,1,-720.88
+2025-03-01,Monthly salary,Salary,67683.0,Income,Bank Transfer,Employer salary credit,2025,3,Mar,2025-03,Saturday,1,1,0,67683.0
+2025-03-29,Weekend brunch,Food,700.43,Expense,UPI,,2025,3,Mar,2025-03,Saturday,29,0,1,-700.43
+2025-12-17,Restaurant dinner,Food,811.21,Expense,Cash,,2025,12,Dec,2025-12,Wednesday,17,0,1,-811.21
+2025-08-30,Cab ride,Transport,323.08,Expense,UPI,,2025,8,Aug,2025-08,Saturday,30,0,1,-323.08
+2025-09-14,Gaming top-up,Entertainment,865.77,Expense,UPI,,2025,9,Sep,2025-09,Sunday,14,0,1,-865.77
+2025-11-30,Restaurant dinner,Food,838.55,Expense,UPI,,2025,11,Nov,2025-11,Sunday,30,0,1,-838.55
+2025-01-26,Monthly provisions,Groceries,1518.58,Expense,Debit Card,,2025,1,Jan,2025-01,Sunday,26,0,1,-1518.58
+2025-02-01,Amusement park entry,Entertainment,258.66,Expense,UPI,,2025,2,Feb,2025-02,Saturday,1,0,1,-258.66
+2025-10-12,Cab ride,Transport,150.25,Expense,UPI,,2025,10,Oct,2025-10,Sunday,12,0,1,-150.25
+2025-07-01,Mobile recharge,Bills,2354.23,Expense,Bank Transfer,,2025,7,Jul,2025-07,Tuesday,1,0,1,-2354.23
+2025-11-26,Electronics purchase,Shopping,6225.98,Expense,UPI,,2025,11,Nov,2025-11,Wednesday,26,0,1,-6225.98
+2025-07-08,Fuel top-up,Transport,273.94,Expense,UPI,,2025,7,Jul,2025-07,Tuesday,8,0,1,-273.94
+2025-07-09,Food delivery,Food,441.24,Expense,UPI,,2025,7,Jul,2025-07,Wednesday,9,0,1,-441.24
+2025-05-15,Food delivery,Food,764.43,Expense,UPI,,2025,5,May,2025-05,Thursday,15,0,1,-764.43
+2025-03-31,Cooking gas cylinder,Bills,1572.44,Expense,UPI,,2025,3,Mar,2025-03,Monday,31,0,1,-1572.44
+2025-10-05,Medicines,Healthcare,3765.1,Expense,UPI,,2025,10,Oct,2025-10,Sunday,5,0,1,-3765.1
+2025-01-25,Movie tickets,Entertainment,1014.46,Expense,Credit Card,,2025,1,Jan,2025-01,Saturday,25,0,1,-1014.46
+2025-01-21,Movie tickets,Entertainment,648.4,Expense,UPI,,2025,1,Jan,2025-01,Tuesday,21,0,1,-648.4
+2025-02-04,Auto fare,Transport,147.37,Expense,UPI,,2025,2,Feb,2025-02,Tuesday,4,0,1,-147.37
+2025-04-02,Grocery shopping,Groceries,1264.16,Expense,UPI,,2025,4,Apr,2025-04,Wednesday,2,0,1,-1264.16
+2025-05-28,Weekend brunch,Food,393.25,Expense,UPI,,2025,5,May,2025-05,Wednesday,28,0,1,-393.25
+2025-11-10,Toiletries,Personal Care,1164.5,Expense,Cash,,2025,11,Nov,2025-11,Monday,10,0,1,-1164.5
+2025-02-06,Cafe visit,Food,346.54,Expense,Cash,,2025,2,Feb,2025-02,Thursday,6,0,1,-346.54
+2025-01-13,Cafe visit,Food,867.6,Expense,UPI,,2025,1,Jan,2025-01,Monday,13,0,1,-867.6
+2025-12-15,Monthly provisions,Groceries,750.75,Expense,Cash,,2025,12,Dec,2025-12,Monday,15,0,1,-750.75
+2025-11-28,Food delivery,Food,516.87,Expense,Cash,,2025,11,Nov,2025-11,Friday,28,0,1,-516.87
+2025-11-25,Supermarket order,Groceries,785.22,Expense,UPI,,2025,11,Nov,2025-11,Tuesday,25,0,1,-785.22
+2025-05-15,Electricity bill,Bills,3380.71,Expense,UPI,,2025,5,May,2025-05,Thursday,15,0,1,-3380.71
+2025-07-24,Office canteen,Food,771.52,Expense,Credit Card,,2025,7,Jul,2025-07,Thursday,24,0,1,-771.52
+2025-07-15,Monthly provisions,Groceries,588.71,Expense,UPI,,2025,7,Jul,2025-07,Tuesday,15,0,1,-588.71
+2025-06-23,Weekend brunch,Food,837.89,Expense,UPI,,2025,6,Jun,2025-06,Monday,23,0,1,-837.89
+2025-08-22,Parking fee,Transport,185.42,Expense,UPI,,2025,8,Aug,2025-08,Friday,22,0,1,-185.42
+2025-04-05,Weekend brunch,Food,730.5,Expense,Credit Card,,2025,4,Apr,2025-04,Saturday,5,0,1,-730.5
+2025-09-01,Monthly salary,Salary,72231.0,Income,Bank Transfer,Employer salary credit,2025,9,Sep,2025-09,Monday,1,1,0,72231.0
+2025-08-04,Spotify subscription,Subscriptions,192.03,Expense,Credit Card,,2025,8,Aug,2025-08,Monday,4,0,1,-192.03
+2025-02-19,Mobile recharge,Bills,2121.73,Expense,UPI,,2025,2,Feb,2025-02,Wednesday,19,0,1,-2121.73
+2025-08-19,Gym membership,Personal Care,562.47,Expense,UPI,,2025,8,Aug,2025-08,Tuesday,19,0,1,-562.47
+2025-07-03,Lunch order,Food,557.78,Expense,Credit Card,,2025,7,Jul,2025-07,Thursday,3,0,1,-557.78
+2025-09-12,Vegetables and fruits,Groceries,525.08,Expense,UPI,,2025,9,Sep,2025-09,Friday,12,0,1,-525.08
+2025-02-19,Cab ride,Transport,36.96,Expense,Cash,,2025,2,Feb,2025-02,Wednesday,19,0,1,-36.96
+2025-01-10,Parking fee,Transport,42.02,Expense,UPI,,2025,1,Jan,2025-01,Friday,10,0,1,-42.02
+2025-05-06,Electricity bill,Bills,2691.41,Expense,UPI,,2025,5,May,2025-05,Tuesday,6,0,1,-2691.41
+2025-07-24,Footwear,Shopping,2370.49,Expense,Credit Card,,2025,7,Jul,2025-07,Thursday,24,0,1,-2370.49
+2025-04-23,Medicines,Healthcare,366.95,Expense,Credit Card,,2025,4,Apr,2025-04,Wednesday,23,0,1,-366.95
+2025-05-23,Spotify subscription,Subscriptions,139.29,Expense,Credit Card,,2025,5,May,2025-05,Friday,23,0,1,-139.29
+2025-12-18,Netflix subscription,Subscriptions,172.15,Expense,Credit Card,,2025,12,Dec,2025-12,Thursday,18,0,1,-172.15
+2025-06-03,Parking fee,Transport,217.78,Expense,UPI,,2025,6,Jun,2025-06,Tuesday,3,0,1,-217.78
+2025-06-26,Milk and essentials,Groceries,777.87,Expense,UPI,,2025,6,Jun,2025-06,Thursday,26,0,1,-777.87
+2025-03-01,Parking fee,Transport,123.92,Expense,UPI,,2025,3,Mar,2025-03,Saturday,1,0,1,-123.92
+2025-06-11,Auto fare,Transport,177.11,Expense,UPI,,2025,6,Jun,2025-06,Wednesday,11,0,1,-177.11
+2025-01-03,Auto fare,Transport,76.02,Expense,Cash,,2025,1,Jan,2025-01,Friday,3,0,1,-76.02
+2025-04-22,Toiletries,Personal Care,1078.55,Expense,Credit Card,,2025,4,Apr,2025-04,Tuesday,22,0,1,-1078.55
+2025-05-15,Fuel top-up,Transport,296.47,Expense,UPI,,2025,5,May,2025-05,Thursday,15,0,1,-296.47
+2025-01-12,Lunch order,Food,275.19,Expense,UPI,,2025,1,Jan,2025-01,Sunday,12,0,1,-275.19
+2025-01-20,Fuel top-up,Transport,245.9,Expense,UPI,,2025,1,Jan,2025-01,Monday,20,0,1,-245.9
+2025-06-25,Fuel top-up,Transport,177.09,Expense,Cash,,2025,6,Jun,2025-06,Wednesday,25,0,1,-177.09
+2025-12-30,House rent,Rent,14995.3,Expense,Bank Transfer,,2025,12,Dec,2025-12,Tuesday,30,0,1,-14995.3
+2025-12-14,Miscellaneous expense,Other,310.84,Expense,UPI,,2025,12,Dec,2025-12,Sunday,14,0,1,-310.84
+2025-12-31,Movie tickets,Entertainment,2052.93,Expense,Credit Card,,2025,12,Dec,2025-12,Wednesday,31,0,1,-2052.93
+2025-02-07,Cooking gas cylinder,Bills,796.99,Expense,Bank Transfer,,2025,2,Feb,2025-02,Friday,7,0,1,-796.99
+2025-06-15,Cloud storage subscription,Subscriptions,479.23,Expense,Credit Card,,2025,6,Jun,2025-06,Sunday,15,0,1,-479.23
+2025-10-20,Fuel top-up,Transport,195.78,Expense,UPI,,2025,10,Oct,2025-10,Monday,20,0,1,-195.78
+2025-10-16,Weekend brunch,Food,609.57,Expense,UPI,,2025,10,Oct,2025-10,Thursday,16,0,1,-609.57
+2025-05-20,Concert pass,Entertainment,767.92,Expense,UPI,,2025,5,May,2025-05,Tuesday,20,0,1,-767.92
+2025-04-11,Mobile recharge,Bills,756.17,Expense,UPI,,2025,4,Apr,2025-04,Friday,11,0,1,-756.17
+2025-04-16,Bus ticket,Transport,304.18,Expense,Cash,,2025,4,Apr,2025-04,Wednesday,16,0,1,-304.18
+2025-12-27,Home supplies,Shopping,1232.21,Expense,UPI,,2025,12,Dec,2025-12,Saturday,27,0,1,-1232.21
+2025-02-06,Spotify subscription,Subscriptions,279.99,Expense,Credit Card,,2025,2,Feb,2025-02,Thursday,6,0,1,-279.99
+2025-06-27,Lunch order,Food,408.36,Expense,Cash,,2025,6,Jun,2025-06,Friday,27,0,1,-408.36
+2025-05-16,Auto fare,Transport,220.91,Expense,UPI,,2025,5,May,2025-05,Friday,16,0,1,-220.91
+2025-09-16,Bus ticket,Transport,113.59,Expense,UPI,,2025,9,Sep,2025-09,Tuesday,16,0,1,-113.59
+2025-12-23,Metro recharge,Transport,117.34,Expense,UPI,,2025,12,Dec,2025-12,Tuesday,23,0,1,-117.34
+2025-01-26,Cab ride,Transport,95.12,Expense,UPI,,2025,1,Jan,2025-01,Sunday,26,0,1,-95.12
+2025-04-09,Metro recharge,Transport,62.8,Expense,Cash,,2025,4,Apr,2025-04,Wednesday,9,0,1,-62.8
+2025-11-03,Food delivery,Food,992.55,Expense,Cash,,2025,11,Nov,2025-11,Monday,3,0,1,-992.55
+2025-12-21,Cooking gas cylinder,Bills,1822.12,Expense,Bank Transfer,,2025,12,Dec,2025-12,Sunday,21,0,1,-1822.12
+2025-04-17,Office canteen,Food,732.52,Expense,Credit Card,,2025,4,Apr,2025-04,Thursday,17,0,1,-732.52
+2025-08-24,Food delivery,Food,705.01,Expense,UPI,,2025,8,Aug,2025-08,Sunday,24,0,1,-705.01
+2025-03-17,Cloud storage subscription,Subscriptions,512.05,Expense,Credit Card,,2025,3,Mar,2025-03,Monday,17,0,1,-512.05
+2025-02-17,Bus ticket,Transport,39.7,Expense,UPI,,2025,2,Feb,2025-02,Monday,17,0,1,-39.7
+2025-08-14,Cafe visit,Food,685.48,Expense,UPI,,2025,8,Aug,2025-08,Thursday,14,0,1,-685.48
+2025-02-25,Gaming top-up,Entertainment,1388.61,Expense,UPI,,2025,2,Feb,2025-02,Tuesday,25,0,1,-1388.61
+2025-08-11,Weekend brunch,Food,694.85,Expense,Cash,,2025,8,Aug,2025-08,Monday,11,0,1,-694.85
+2025-02-01,Restaurant dinner,Food,287.65,Expense,UPI,,2025,2,Feb,2025-02,Saturday,1,0,1,-287.65
+2025-08-20,Metro recharge,Transport,105.0,Expense,UPI,,2025,8,Aug,2025-08,Wednesday,20,0,1,-105.0
+2025-07-30,Cooking gas cylinder,Bills,2216.61,Expense,Bank Transfer,,2025,7,Jul,2025-07,Wednesday,30,0,1,-2216.61
+2025-11-07,Supermarket order,Groceries,357.97,Expense,UPI,,2025,11,Nov,2025-11,Friday,7,0,1,-357.97
+2025-04-16,Fuel top-up,Transport,218.2,Expense,Cash,,2025,4,Apr,2025-04,Wednesday,16,0,1,-218.2
+2025-01-24,Late night snacks,Food,365.43,Expense,Cash,,2025,1,Jan,2025-01,Friday,24,0,1,-365.43
+2025-07-04,Medicines,Healthcare,2507.05,Expense,Credit Card,,2025,7,Jul,2025-07,Friday,4,0,1,-2507.05
+2025-05-18,Skincare products,Personal Care,169.07,Expense,Cash,,2025,5,May,2025-05,Sunday,18,0,1,-169.07
+2025-05-29,Lunch order,Food,543.72,Expense,UPI,,2025,5,May,2025-05,Thursday,29,0,1,-543.72
+2025-05-08,Late night snacks,Food,582.88,Expense,Cash,,2025,5,May,2025-05,Thursday,8,0,1,-582.88
+2025-02-17,Clothes shopping,Shopping,1410.62,Expense,Credit Card,,2025,2,Feb,2025-02,Monday,17,0,1,-1410.62
+2025-11-24,Internet bill,Bills,2155.41,Expense,Bank Transfer,,2025,11,Nov,2025-11,Monday,24,0,1,-2155.41
+2025-03-22,Street food,Food,460.17,Expense,Cash,,2025,3,Mar,2025-03,Saturday,22,0,1,-460.17
+2025-10-02,Office canteen,Food,936.28,Expense,UPI,,2025,10,Oct,2025-10,Thursday,2,0,1,-936.28
+2025-11-16,Restaurant dinner,Food,357.74,Expense,Credit Card,,2025,11,Nov,2025-11,Sunday,16,0,1,-357.74
+2025-05-08,Metro recharge,Transport,55.56,Expense,UPI,,2025,5,May,2025-05,Thursday,8,0,1,-55.56
+2025-01-01,Monthly salary,Salary,67589.0,Income,Bank Transfer,Employer salary credit,2025,1,Jan,2025-01,Wednesday,1,1,0,67589.0
+2025-10-01,Gift purchase,Shopping,5768.96,Expense,Debit Card,,2025,10,Oct,2025-10,Wednesday,1,0,1,-5768.96
+2025-09-18,Cafe visit,Food,761.05,Expense,UPI,,2025,9,Sep,2025-09,Thursday,18,0,1,-761.05
+2025-06-16,Salon visit,Personal Care,365.32,Expense,Credit Card,,2025,6,Jun,2025-06,Monday,16,0,1,-365.32
+2025-03-05,Street food,Food,245.04,Expense,UPI,,2025,3,Mar,2025-03,Wednesday,5,0,1,-245.04
+2025-05-07,Street food,Food,728.08,Expense,Cash,,2025,5,May,2025-05,Wednesday,7,0,1,-728.08
+2025-06-10,Fuel top-up,Transport,93.52,Expense,UPI,,2025,6,Jun,2025-06,Tuesday,10,0,1,-93.52
+2025-11-01,Salon visit,Personal Care,235.17,Expense,Credit Card,,2025,11,Nov,2025-11,Saturday,1,0,1,-235.17
+2025-08-12,Gaming top-up,Entertainment,556.03,Expense,Credit Card,,2025,8,Aug,2025-08,Tuesday,12,0,1,-556.03
+2025-03-04,Home supplies,Shopping,2468.58,Expense,UPI,,2025,3,Mar,2025-03,Tuesday,4,0,1,-2468.58
+2025-11-06,Late night snacks,Food,414.1,Expense,Credit Card,,2025,11,Nov,2025-11,Thursday,6,0,1,-414.1
+2025-07-31,Bus ticket,Transport,185.87,Expense,UPI,,2025,7,Jul,2025-07,Thursday,31,0,1,-185.87
+2025-12-07,Office canteen,Food,274.76,Expense,UPI,,2025,12,Dec,2025-12,Sunday,7,0,1,-274.76
+2025-09-17,Amusement park entry,Entertainment,1185.14,Expense,Credit Card,,2025,9,Sep,2025-09,Wednesday,17,0,1,-1185.14
+2025-06-21,Fixed deposit interest,Investments,490.0,Income,Bank Transfer,,2025,6,Jun,2025-06,Saturday,21,1,0,490.0
+2025-09-28,Street food,Food,794.45,Expense,UPI,,2025,9,Sep,2025-09,Sunday,28,0,1,-794.45
+2025-01-03,Netflix subscription,Subscriptions,651.26,Expense,Credit Card,,2025,1,Jan,2025-01,Friday,3,0,1,-651.26
+2025-05-21,Cloud storage subscription,Subscriptions,231.53,Expense,Credit Card,,2025,5,May,2025-05,Wednesday,21,0,1,-231.53
+2025-04-17,Cab ride,Transport,263.41,Expense,UPI,,2025,4,Apr,2025-04,Thursday,17,0,1,-263.41
+2025-07-03,Lunch order,Food,557.78,Expense,UPI,,2025,7,Jul,2025-07,Thursday,3,0,1,-557.78
+2025-11-21,Auto fare,Transport,234.01,Expense,UPI,,2025,11,Nov,2025-11,Friday,21,0,1,-234.01
+2025-03-17,Supermarket order,Groceries,1919.84,Expense,Debit Card,,2025,3,Mar,2025-03,Monday,17,0,1,-1919.84
+2025-09-17,Vegetables and fruits,Groceries,1747.75,Expense,UPI,,2025,9,Sep,2025-09,Wednesday,17,0,1,-1747.75
+2025-06-26,Mobile recharge,Bills,2213.97,Expense,Bank Transfer,,2025,6,Jun,2025-06,Thursday,26,0,1,-2213.97
+2025-10-14,Fuel top-up,Transport,204.81,Expense,UPI,,2025,10,Oct,2025-10,Tuesday,14,0,1,-204.81
+2025-07-31,Supermarket order,Groceries,869.66,Expense,UPI,,2025,7,Jul,2025-07,Thursday,31,0,1,-869.66
+2025-12-08,Restaurant dinner,Food,1052.29,Expense,UPI,,2025,12,Dec,2025-12,Monday,8,0,1,-1052.29
+2025-06-08,Movie tickets,Entertainment,408.98,Expense,Credit Card,,2025,6,Jun,2025-06,Sunday,8,0,1,-408.98
+2025-04-05,Cafe visit,Food,447.22,Expense,UPI,,2025,4,Apr,2025-04,Saturday,5,0,1,-447.22
+2025-07-14,Vegetables and fruits,Groceries,1532.18,Expense,UPI,,2025,7,Jul,2025-07,Monday,14,0,1,-1532.18
+2025-03-13,Movie tickets,Entertainment,1187.6,Expense,UPI,,2025,3,Mar,2025-03,Thursday,13,0,1,-1187.6
+2025-03-05,Fuel top-up,Transport,395.09,Expense,UPI,,2025,3,Mar,2025-03,Wednesday,5,0,1,-395.09
+2025-11-24,Milk and essentials,Groceries,1049.89,Expense,Debit Card,,2025,11,Nov,2025-11,Monday,24,0,1,-1049.89
+2025-11-05,Lab tests,Healthcare,4090.77,Expense,Credit Card,,2025,11,Nov,2025-11,Wednesday,5,0,1,-4090.77
+2025-04-17,Bus ticket,Transport,278.66,Expense,UPI,,2025,4,Apr,2025-04,Thursday,17,0,1,-278.66
+2025-11-08,Bus ticket,Transport,226.12,Expense,UPI,,2025,11,Nov,2025-11,Saturday,8,0,1,-226.12
+2025-08-08,Fixed deposit interest,Investments,1162.0,Income,Bank Transfer,,2025,8,Aug,2025-08,Friday,8,1,0,1162.0
+2025-07-25,Vegetables and fruits,Groceries,742.12,Expense,Cash,,2025,7,Jul,2025-07,Friday,25,0,1,-742.12
+2025-12-19,Fuel top-up,Transport,383.38,Expense,UPI,,2025,12,Dec,2025-12,Friday,19,0,1,-383.38
+2025-03-04,Cooking gas cylinder,Bills,2248.37,Expense,Bank Transfer,,2025,3,Mar,2025-03,Tuesday,4,0,1,-2248.37
+2025-03-08,Electricity bill,Bills,2083.76,Expense,Bank Transfer,,2025,3,Mar,2025-03,Saturday,8,0,1,-2083.76
+2025-12-13,Parking fee,Transport,365.39,Expense,UPI,,2025,12,Dec,2025-12,Saturday,13,0,1,-365.39
+2025-01-25,Cab ride,Transport,208.98,Expense,UPI,,2025,1,Jan,2025-01,Saturday,25,0,1,-208.98
+2025-04-19,Street food,Food,207.36,Expense,UPI,,2025,4,Apr,2025-04,Saturday,19,0,1,-207.36
+2025-11-20,Cafe visit,Food,882.48,Expense,UPI,,2025,11,Nov,2025-11,Thursday,20,0,1,-882.48
+2025-01-25,Food delivery,Food,485.91,Expense,UPI,,2025,1,Jan,2025-01,Saturday,25,0,1,-485.91
+2025-06-09,Electricity bill,Bills,1565.46,Expense,UPI,,2025,6,Jun,2025-06,Monday,9,0,1,-1565.46
+2025-01-08,Parking fee,Transport,52.74,Expense,UPI,,2025,1,Jan,2025-01,Wednesday,8,0,1,-52.74
+2025-10-14,Weekend brunch,Food,372.98,Expense,Cash,,2025,10,Oct,2025-10,Tuesday,14,0,1,-372.98
+2025-04-11,Restaurant dinner,Food,246.29,Expense,UPI,,2025,4,Apr,2025-04,Friday,11,0,1,-246.29
+2025-09-12,Parking fee,Transport,192.87,Expense,UPI,,2025,9,Sep,2025-09,Friday,12,0,1,-192.87
+2025-11-13,Bowling with friends,Entertainment,934.44,Expense,UPI,,2025,11,Nov,2025-11,Thursday,13,0,1,-934.44
+2025-05-14,Bus ticket,Transport,334.43,Expense,Cash,,2025,5,May,2025-05,Wednesday,14,0,1,-334.43
+2025-06-10,Fuel top-up,Transport,144.96,Expense,Cash,,2025,6,Jun,2025-06,Tuesday,10,0,1,-144.96
+2025-08-20,Cloud storage subscription,Subscriptions,201.94,Expense,UPI,,2025,8,Aug,2025-08,Wednesday,20,0,1,-201.94
+2025-06-06,Vegetables and fruits,Groceries,1479.92,Expense,UPI,,2025,6,Jun,2025-06,Friday,6,0,1,-1479.92
+2025-03-30,Lab tests,Healthcare,836.33,Expense,Cash,,2025,3,Mar,2025-03,Sunday,30,0,1,-836.33
+2025-03-30,Cab ride,Transport,334.32,Expense,UPI,,2025,3,Mar,2025-03,Sunday,30,0,1,-334.32
+2025-09-14,Late night snacks,Food,237.23,Expense,UPI,,2025,9,Sep,2025-09,Sunday,14,0,1,-237.23
+2025-06-19,Metro recharge,Transport,183.91,Expense,UPI,,2025,6,Jun,2025-06,Thursday,19,0,1,-183.91
+2025-03-13,Street food,Food,704.65,Expense,Cash,,2025,3,Mar,2025-03,Thursday,13,0,1,-704.65
+2025-07-25,Parking fee,Transport,365.65,Expense,UPI,,2025,7,Jul,2025-07,Friday,25,0,1,-365.65
+2025-04-29,Lunch order,Food,846.69,Expense,Cash,,2025,4,Apr,2025-04,Tuesday,29,0,1,-846.69
+2025-07-18,Food delivery,Food,370.18,Expense,Cash,,2025,7,Jul,2025-07,Friday,18,0,1,-370.18
+2025-02-26,Supermarket order,Groceries,1302.86,Expense,Cash,,2025,2,Feb,2025-02,Wednesday,26,0,1,-1302.86
+2025-10-07,Skincare products,Personal Care,216.64,Expense,Credit Card,,2025,10,Oct,2025-10,Tuesday,7,0,1,-216.64
+2025-05-13,House rent,Rent,14701.55,Expense,Bank Transfer,,2025,5,May,2025-05,Tuesday,13,0,1,-14701.55
+2025-06-07,Office canteen,Food,462.95,Expense,Cash,,2025,6,Jun,2025-06,Saturday,7,0,1,-462.95
+2025-01-26,Food delivery,Food,233.12,Expense,UPI,,2025,1,Jan,2025-01,Sunday,26,0,1,-233.12
+2025-08-03,Restaurant dinner,Food,158.55,Expense,UPI,,2025,8,Aug,2025-08,Sunday,3,0,1,-158.55
+2025-07-01,Monthly salary,Salary,72329.0,Income,Bank Transfer,Employer salary credit,2025,7,Jul,2025-07,Tuesday,1,1,0,72329.0
+2025-05-10,Concert pass,Entertainment,1394.8,Expense,Credit Card,,2025,5,May,2025-05,Saturday,10,0,1,-1394.8
+2025-12-11,Cafe visit,Food,853.09,Expense,UPI,,2025,12,Dec,2025-12,Thursday,11,0,1,-853.09
+2025-12-29,Gaming top-up,Entertainment,287.51,Expense,Credit Card,,2025,12,Dec,2025-12,Monday,29,0,1,-287.51
+2025-04-12,Auto fare,Transport,361.61,Expense,UPI,,2025,4,Apr,2025-04,Saturday,12,0,1,-361.61
+2025-11-28,Auto fare,Transport,413.83,Expense,UPI,,2025,11,Nov,2025-11,Friday,28,0,1,-413.83
+2025-12-28,Monthly provisions,Groceries,493.83,Expense,UPI,,2025,12,Dec,2025-12,Sunday,28,0,1,-493.83
+2025-11-24,Restaurant dinner,Food,889.07,Expense,UPI,,2025,11,Nov,2025-11,Monday,24,0,1,-889.07
+2025-02-16,Netflix subscription,Subscriptions,402.06,Expense,Credit Card,,2025,2,Feb,2025-02,Sunday,16,0,1,-402.06
+2025-04-03,Lunch order,Food,671.39,Expense,UPI,,2025,4,Apr,2025-04,Thursday,3,0,1,-671.39
+2025-06-07,Bus ticket,Transport,148.74,Expense,UPI,,2025,6,Jun,2025-06,Saturday,7,0,1,-148.74
+2025-09-11,Salon visit,Personal Care,206.49,Expense,UPI,,2025,9,Sep,2025-09,Thursday,11,0,1,-206.49
+2025-08-12,Stationery,Other,986.41,Expense,UPI,,2025,8,Aug,2025-08,Tuesday,12,0,1,-986.41
+2025-11-04,Spotify subscription,Subscriptions,601.81,Expense,Credit Card,,2025,11,Nov,2025-11,Tuesday,4,0,1,-601.81
+2025-08-04,Fuel top-up,Transport,325.59,Expense,UPI,,2025,8,Aug,2025-08,Monday,4,0,1,-325.59
+2025-01-20,Vegetables and fruits,Groceries,1872.11,Expense,UPI,,2025,1,Jan,2025-01,Monday,20,0,1,-1872.11
+2025-01-05,Cloud storage subscription,Subscriptions,134.51,Expense,Credit Card,,2025,1,Jan,2025-01,Sunday,5,0,1,-134.51
+2025-10-25,Cloud storage subscription,Subscriptions,695.53,Expense,UPI,,2025,10,Oct,2025-10,Saturday,25,0,1,-695.53
+2025-11-10,Netflix subscription,Subscriptions,554.5,Expense,UPI,,2025,11,Nov,2025-11,Monday,10,0,1,-554.5
+2025-10-03,Office canteen,Food,718.72,Expense,UPI,,2025,10,Oct,2025-10,Friday,3,0,1,-718.72
+2025-01-28,Cafe visit,Food,423.0,Expense,Cash,,2025,1,Jan,2025-01,Tuesday,28,0,1,-423.0
+2025-01-15,Lab tests,Healthcare,1304.55,Expense,UPI,,2025,1,Jan,2025-01,Wednesday,15,0,1,-1304.55
+2025-12-23,Certification exam fee,Education,2777.14,Expense,UPI,,2025,12,Dec,2025-12,Tuesday,23,0,1,-2777.14
+2025-12-20,Bus ticket,Transport,132.52,Expense,Cash,,2025,12,Dec,2025-12,Saturday,20,0,1,-132.52
+2025-01-24,Milk and essentials,Groceries,1804.22,Expense,UPI,,2025,1,Jan,2025-01,Friday,24,0,1,-1804.22
+2025-09-16,Bus ticket,Transport,210.83,Expense,UPI,,2025,9,Sep,2025-09,Tuesday,16,0,1,-210.83
+2025-08-12,Fuel top-up,Transport,244.85,Expense,Cash,,2025,8,Aug,2025-08,Tuesday,12,0,1,-244.85
+2025-06-26,Dental checkup,Healthcare,2154.02,Expense,UPI,,2025,6,Jun,2025-06,Thursday,26,0,1,-2154.02
+2025-06-18,Office canteen,Food,196.37,Expense,Credit Card,,2025,6,Jun,2025-06,Wednesday,18,0,1,-196.37
+2025-09-10,Gaming top-up,Entertainment,1310.02,Expense,UPI,,2025,9,Sep,2025-09,Wednesday,10,0,1,-1310.02
+2025-06-07,Food delivery,Food,662.83,Expense,UPI,,2025,6,Jun,2025-06,Saturday,7,0,1,-662.83
+2025-09-17,Grocery shopping,Groceries,943.32,Expense,UPI,,2025,9,Sep,2025-09,Wednesday,17,0,1,-943.32
+2025-05-14,Vegetables and fruits,Groceries,2124.54,Expense,Debit Card,,2025,5,May,2025-05,Wednesday,14,0,1,-2124.54
+2025-01-10,Bus ticket,Transport,288.15,Expense,UPI,,2025,1,Jan,2025-01,Friday,10,0,1,-288.15
+2025-11-28,House rent,Rent,14710.08,Expense,Bank Transfer,,2025,11,Nov,2025-11,Friday,28,0,1,-14710.08
+2025-05-25,Online course,Education,752.87,Expense,UPI,,2025,5,May,2025-05,Sunday,25,0,1,-752.87
+2025-01-17,Online course,Education,2909.25,Expense,UPI,,2025,1,Jan,2025-01,Friday,17,0,1,-2909.25
+2025-07-01,Reference books,Education,831.1,Expense,UPI,,2025,7,Jul,2025-07,Tuesday,1,0,1,-831.1
+2025-05-27,Food delivery,Food,372.4,Expense,UPI,,2025,5,May,2025-05,Tuesday,27,0,1,-372.4
+2025-01-22,Electricity bill,Bills,1257.13,Expense,UPI,,2025,1,Jan,2025-01,Wednesday,22,0,1,-1257.13
+2025-03-31,Gym membership,Personal Care,879.82,Expense,UPI,,2025,3,Mar,2025-03,Monday,31,0,1,-879.82
+2025-05-23,Restaurant dinner,Food,902.7,Expense,UPI,,2025,5,May,2025-05,Friday,23,0,1,-902.7
+2025-12-30,Bowling with friends,Entertainment,275.96,Expense,Credit Card,,2025,12,Dec,2025-12,Tuesday,30,0,1,-275.96
+2025-08-07,Grocery shopping,Groceries,1135.84,Expense,Debit Card,,2025,8,Aug,2025-08,Thursday,7,0,1,-1135.84
+2025-08-08,House rent,Rent,15328.28,Expense,Bank Transfer,,2025,8,Aug,2025-08,Friday,8,0,1,-15328.28
+2025-04-12,Office canteen,Food,587.85,Expense,UPI,,2025,4,Apr,2025-04,Saturday,12,0,1,-587.85
+2025-12-18,Bus ticket,Transport,227.15,Expense,UPI,,2025,12,Dec,2025-12,Thursday,18,0,1,-227.15
+2025-09-24,Fuel top-up,Transport,356.71,Expense,UPI,,2025,9,Sep,2025-09,Wednesday,24,0,1,-356.71
+2025-04-21,Auto fare,Transport,391.71,Expense,UPI,,2025,4,Apr,2025-04,Monday,21,0,1,-391.71
+2025-12-23,Electronics purchase,Shopping,2811.95,Expense,Credit Card,,2025,12,Dec,2025-12,Tuesday,23,0,1,-2811.95
+2025-10-06,Late night snacks,Food,1044.9,Expense,UPI,,2025,10,Oct,2025-10,Monday,6,0,1,-1044.9
+2025-12-18,Cloud storage subscription,Subscriptions,223.43,Expense,Credit Card,,2025,12,Dec,2025-12,Thursday,18,0,1,-223.43
+2025-11-13,Movie tickets,Entertainment,507.66,Expense,Credit Card,,2025,11,Nov,2025-11,Thursday,13,0,1,-507.66
+2025-02-28,Weekend brunch,Food,485.54,Expense,UPI,,2025,2,Feb,2025-02,Friday,28,0,1,-485.54
+2025-08-10,Gaming top-up,Entertainment,692.28,Expense,UPI,,2025,8,Aug,2025-08,Sunday,10,0,1,-692.28
+2025-04-26,Street food,Food,160.56,Expense,UPI,,2025,4,Apr,2025-04,Saturday,26,0,1,-160.56
+2025-09-26,Street food,Food,392.33,Expense,UPI,,2025,9,Sep,2025-09,Friday,26,0,1,-392.33
+2025-04-08,House rent,Rent,14974.32,Expense,Bank Transfer,,2025,4,Apr,2025-04,Tuesday,8,0,1,-14974.32
+2025-06-13,Amusement park entry,Entertainment,818.8,Expense,UPI,,2025,6,Jun,2025-06,Friday,13,0,1,-818.8
+2025-04-10,Metro recharge,Transport,162.15,Expense,UPI,,2025,4,Apr,2025-04,Thursday,10,0,1,-162.15
+2025-09-22,Auto fare,Transport,147.69,Expense,Cash,,2025,9,Sep,2025-09,Monday,22,0,1,-147.69
+2025-07-29,Weekend trip expenses,Travel,11785.2,Expense,Credit Card,,2025,7,Jul,2025-07,Tuesday,29,0,1,-11785.2
+2025-08-05,Street food,Food,748.38,Expense,Cash,,2025,8,Aug,2025-08,Tuesday,5,0,1,-748.38
+2025-11-04,Cab ride,Transport,334.53,Expense,Cash,,2025,11,Nov,2025-11,Tuesday,4,0,1,-334.53
+2025-03-08,Cloud storage subscription,Subscriptions,217.69,Expense,Credit Card,,2025,3,Mar,2025-03,Saturday,8,0,1,-217.69
+2025-08-16,Workshop registration,Education,3118.48,Expense,Credit Card,,2025,8,Aug,2025-08,Saturday,16,0,1,-3118.48
+2025-09-06,Street food,Food,797.08,Expense,Cash,,2025,9,Sep,2025-09,Saturday,6,0,1,-797.08
+2025-05-11,Weekend brunch,Food,360.49,Expense,UPI,,2025,5,May,2025-05,Sunday,11,0,1,-360.49
+2025-09-10,Parking fee,Transport,370.99,Expense,UPI,,2025,9,Sep,2025-09,Wednesday,10,0,1,-370.99
+2025-11-16,Office canteen,Food,936.41,Expense,Cash,,2025,11,Nov,2025-11,Sunday,16,0,1,-936.41
+2025-02-21,Charity donation,Other,612.95,Expense,Cash,,2025,2,Feb,2025-02,Friday,21,0,1,-612.95
+2025-10-26,Metro recharge,Transport,306.18,Expense,UPI,,2025,10,Oct,2025-10,Sunday,26,0,1,-306.18
+2025-02-15,Metro recharge,Transport,402.69,Expense,Cash,,2025,2,Feb,2025-02,Saturday,15,0,1,-402.69
+2025-03-02,Restaurant dinner,Food,550.76,Expense,UPI,,2025,3,Mar,2025-03,Sunday,2,0,1,-550.76
+2025-08-06,Movie tickets,Entertainment,371.26,Expense,Credit Card,,2025,8,Aug,2025-08,Wednesday,6,0,1,-371.26
+2025-12-20,Spotify subscription,Subscriptions,537.02,Expense,Credit Card,,2025,12,Dec,2025-12,Saturday,20,0,1,-537.02
+2025-03-27,Restaurant dinner,Food,799.8,Expense,UPI,,2025,3,Mar,2025-03,Thursday,27,0,1,-799.8
+2025-10-04,Fuel top-up,Transport,274.46,Expense,Cash,,2025,10,Oct,2025-10,Saturday,4,0,1,-274.46
+2025-03-08,Spotify subscription,Subscriptions,652.18,Expense,Credit Card,,2025,3,Mar,2025-03,Saturday,8,0,1,-652.18
+2025-08-26,Home supplies,Shopping,2559.5,Expense,Debit Card,,2025,8,Aug,2025-08,Tuesday,26,0,1,-2559.5
+2025-12-18,Cooking gas cylinder,Bills,615.08,Expense,UPI,,2025,12,Dec,2025-12,Thursday,18,0,1,-615.08
+2025-04-28,Movie tickets,Entertainment,1348.07,Expense,UPI,,2025,4,Apr,2025-04,Monday,28,0,1,-1348.07
+2025-09-14,House rent,Rent,15192.73,Expense,Bank Transfer,,2025,9,Sep,2025-09,Sunday,14,0,1,-15192.73
+2025-09-29,Auto fare,Transport,187.95,Expense,Cash,,2025,9,Sep,2025-09,Monday,29,0,1,-187.95
+2025-09-07,Lunch order,Food,482.38,Expense,UPI,,2025,9,Sep,2025-09,Sunday,7,0,1,-482.38
+2025-10-13,Spotify subscription,Subscriptions,505.35,Expense,Credit Card,,2025,10,Oct,2025-10,Monday,13,0,1,-505.35
+2025-01-14,Weekend brunch,Food,870.04,Expense,Cash,,2025,1,Jan,2025-01,Tuesday,14,0,1,-870.04
+2025-10-16,Restaurant dinner,Food,570.4,Expense,Credit Card,,2025,10,Oct,2025-10,Thursday,16,0,1,-570.4
+2025-01-03,Electricity bill,Bills,871.71,Expense,Debit Card,,2025,1,Jan,2025-01,Friday,3,0,1,-871.71
+2025-03-21,Cab ride,Transport,44.1,Expense,UPI,,2025,3,Mar,2025-03,Friday,21,0,1,-44.1
+2025-05-19,Electronics purchase,Shopping,3882.68,Expense,Credit Card,,2025,5,May,2025-05,Monday,19,0,1,-3882.68
+2025-06-03,Metro recharge,Transport,94.47,Expense,UPI,,2025,6,Jun,2025-06,Tuesday,3,0,1,-94.47
+2025-12-25,Freelance project payment,Freelance,6463.0,Income,Bank Transfer,,2025,12,Dec,2025-12,Thursday,25,1,0,6463.0
+2025-10-06,Parking fee,Transport,236.46,Expense,Cash,,2025,10,Oct,2025-10,Monday,6,0,1,-236.46
+2025-08-24,Freelance project payment,Freelance,12325.0,Income,Bank Transfer,,2025,8,Aug,2025-08,Sunday,24,1,0,12325.0
+2025-02-05,Milk and essentials,Groceries,2185.89,Expense,Debit Card,,2025,2,Feb,2025-02,Wednesday,5,0,1,-2185.89
+2025-03-20,Office canteen,Food,189.42,Expense,UPI,,2025,3,Mar,2025-03,Thursday,20,0,1,-189.42
+2025-09-27,Cab ride,Transport,277.35,Expense,UPI,,2025,9,Sep,2025-09,Saturday,27,0,1,-277.35
+2025-09-23,Cooking gas cylinder,Bills,2265.34,Expense,UPI,,2025,9,Sep,2025-09,Tuesday,23,0,1,-2265.34
+2025-05-26,Netflix subscription,Subscriptions,621.23,Expense,UPI,,2025,5,May,2025-05,Monday,26,0,1,-621.23
+2025-12-26,Bowling with friends,Entertainment,2092.27,Expense,UPI,,2025,12,Dec,2025-12,Friday,26,0,1,-2092.27
+2025-06-27,Cab ride,Transport,223.25,Expense,UPI,,2025,6,Jun,2025-06,Friday,27,0,1,-223.25
+2025-08-07,Medicines,Healthcare,424.49,Expense,UPI,,2025,8,Aug,2025-08,Thursday,7,0,1,-424.49
+2025-03-12,Amusement park entry,Entertainment,440.62,Expense,UPI,,2025,3,Mar,2025-03,Wednesday,12,0,1,-440.62
+2025-09-11,Office canteen,Food,139.37,Expense,Credit Card,,2025,9,Sep,2025-09,Thursday,11,0,1,-139.37
+2025-05-04,Charity donation,Other,1356.22,Expense,UPI,,2025,5,May,2025-05,Sunday,4,0,1,-1356.22
+2025-11-06,Online course,Education,652.0,Expense,Credit Card,,2025,11,Nov,2025-11,Thursday,6,0,1,-652.0
+2025-07-12,Gaming top-up,Entertainment,1012.07,Expense,UPI,,2025,7,Jul,2025-07,Saturday,12,0,1,-1012.07
+2025-12-09,Monthly provisions,Groceries,1375.43,Expense,Debit Card,,2025,12,Dec,2025-12,Tuesday,9,0,1,-1375.43
+2025-01-17,Electricity bill,Bills,1516.36,Expense,Bank Transfer,,2025,1,Jan,2025-01,Friday,17,0,1,-1516.36
+2025-03-12,Parking fee,Transport,414.79,Expense,Cash,,2025,3,Mar,2025-03,Wednesday,12,0,1,-414.79
+2025-09-16,Freelance project payment,Freelance,6709.0,Income,Bank Transfer,,2025,9,Sep,2025-09,Tuesday,16,1,0,6709.0
+2025-08-06,Certification exam fee,Education,3140.18,Expense,UPI,,2025,8,Aug,2025-08,Wednesday,6,0,1,-3140.18
+2025-04-16,Fuel top-up,Transport,382.3,Expense,Cash,,2025,4,Apr,2025-04,Wednesday,16,0,1,-382.3
+2025-07-01,Parking fee,Transport,186.02,Expense,Cash,,2025,7,Jul,2025-07,Tuesday,1,0,1,-186.02
+2025-03-23,Clothes shopping,Shopping,1191.47,Expense,Credit Card,,2025,3,Mar,2025-03,Sunday,23,0,1,-1191.47
+2025-09-06,Bus ticket,Transport,164.22,Expense,UPI,,2025,9,Sep,2025-09,Saturday,6,0,1,-164.22
+2025-12-26,Auto fare,Transport,322.18,Expense,UPI,,2025,12,Dec,2025-12,Friday,26,0,1,-322.18
+2025-12-15,Salon visit,Personal Care,1233.95,Expense,Cash,,2025,12,Dec,2025-12,Monday,15,0,1,-1233.95
+2025-08-06,Salon visit,Personal Care,268.78,Expense,Credit Card,,2025,8,Aug,2025-08,Wednesday,6,0,1,-268.78
+2025-09-30,Parking fee,Transport,266.81,Expense,UPI,,2025,9,Sep,2025-09,Tuesday,30,0,1,-266.81
+2025-12-21,Late night snacks,Food,896.52,Expense,UPI,,2025,12,Dec,2025-12,Sunday,21,0,1,-896.52
+2025-03-24,Bowling with friends,Entertainment,1571.89,Expense,UPI,,2025,3,Mar,2025-03,Monday,24,0,1,-1571.89
+2025-11-09,Fixed deposit interest,Investments,2058.0,Income,Bank Transfer,,2025,11,Nov,2025-11,Sunday,9,1,0,2058.0
+2025-07-22,Fuel top-up,Transport,401.64,Expense,UPI,,2025,7,Jul,2025-07,Tuesday,22,0,1,-401.64
+2025-07-25,House rent,Rent,15434.06,Expense,Bank Transfer,,2025,7,Jul,2025-07,Friday,25,0,1,-15434.06
+2025-12-08,Bus ticket,Transport,99.03,Expense,UPI,,2025,12,Dec,2025-12,Monday,8,0,1,-99.03
+2025-03-12,Parking fee,Transport,152.63,Expense,UPI,,2025,3,Mar,2025-03,Wednesday,12,0,1,-152.63
+2025-12-14,Office canteen,Food,988.24,Expense,Cash,,2025,12,Dec,2025-12,Sunday,14,0,1,-988.24
+2025-02-12,Dental checkup,Healthcare,455.25,Expense,UPI,,2025,2,Feb,2025-02,Wednesday,12,0,1,-455.25
+2025-03-26,Clothes shopping,Shopping,564.62,Expense,Credit Card,,2025,3,Mar,2025-03,Wednesday,26,0,1,-564.62
+2025-05-16,Parking fee,Transport,151.9,Expense,UPI,,2025,5,May,2025-05,Friday,16,0,1,-151.9
+2025-08-08,Fuel top-up,Transport,142.74,Expense,UPI,,2025,8,Aug,2025-08,Friday,8,0,1,-142.74
+2025-10-16,Auto fare,Transport,317.26,Expense,UPI,,2025,10,Oct,2025-10,Thursday,16,0,1,-317.26
+2025-02-23,Dental checkup,Healthcare,3582.12,Expense,Credit Card,,2025,2,Feb,2025-02,Sunday,23,0,1,-3582.12
+2025-08-01,Milk and essentials,Groceries,1557.47,Expense,Cash,,2025,8,Aug,2025-08,Friday,1,0,1,-1557.47
+2025-07-06,Fixed deposit interest,Investments,502.0,Income,Bank Transfer,,2025,7,Jul,2025-07,Sunday,6,1,0,502.0
+2025-06-06,Food delivery,Food,747.06,Expense,Credit Card,,2025,6,Jun,2025-06,Friday,6,0,1,-747.06
+2025-06-18,Parking fee,Transport,323.87,Expense,UPI,,2025,6,Jun,2025-06,Wednesday,18,0,1,-323.87
+2025-05-27,Gift purchase,Shopping,2938.39,Expense,Credit Card,,2025,5,May,2025-05,Tuesday,27,0,1,-2938.39
+2025-08-10,Cooking gas cylinder,Bills,1484.6,Expense,Bank Transfer,,2025,8,Aug,2025-08,Sunday,10,0,1,-1484.6
+2025-03-26,Late night snacks,Food,775.81,Expense,UPI,,2025,3,Mar,2025-03,Wednesday,26,0,1,-775.81
+2025-04-30,Bus ticket,Transport,221.18,Expense,UPI,,2025,4,Apr,2025-04,Wednesday,30,0,1,-221.18
+2025-04-09,Mobile recharge,Bills,2485.19,Expense,Bank Transfer,,2025,4,Apr,2025-04,Wednesday,9,0,1,-2485.19
+2025-09-08,Weekend brunch,Food,511.64,Expense,Credit Card,,2025,9,Sep,2025-09,Monday,8,0,1,-511.64
+2025-07-29,Freelance project payment,Freelance,9591.0,Income,Bank Transfer,,2025,7,Jul,2025-07,Tuesday,29,1,0,9591.0
+2025-05-09,Parking fee,Transport,155.77,Expense,UPI,,2025,5,May,2025-05,Friday,9,0,1,-155.77
+2025-08-03,Lab tests,Healthcare,3997.15,Expense,Credit Card,,2025,8,Aug,2025-08,Sunday,3,0,1,-3997.15
+2025-04-27,Auto fare,Transport,271.94,Expense,Cash,,2025,4,Apr,2025-04,Sunday,27,0,1,-271.94
+2025-11-09,Food delivery,Food,382.44,Expense,Credit Card,,2025,11,Nov,2025-11,Sunday,9,0,1,-382.44
+2025-11-28,Metro recharge,Transport,126.22,Expense,Cash,,2025,11,Nov,2025-11,Friday,28,0,1,-126.22
+2025-04-26,Food delivery,Food,391.75,Expense,UPI,,2025,4,Apr,2025-04,Saturday,26,0,1,-391.75
+2025-12-31,Vegetables and fruits,Groceries,895.79,Expense,UPI,,2025,12,Dec,2025-12,Wednesday,31,0,1,-895.79
+2025-10-09,Metro recharge,Transport,90.23,Expense,UPI,,2025,10,Oct,2025-10,Thursday,9,0,1,-90.23
+2025-03-12,Parking fee,Transport,314.58,Expense,UPI,,2025,3,Mar,2025-03,Wednesday,12,0,1,-314.58
+2025-08-25,Clothes shopping,Shopping,3354.77,Expense,UPI,,2025,8,Aug,2025-08,Monday,25,0,1,-3354.77
+2025-11-29,Milk and essentials,Groceries,839.51,Expense,UPI,,2025,11,Nov,2025-11,Saturday,29,0,1,-839.51
+2025-11-03,Skincare products,Personal Care,817.28,Expense,Cash,,2025,11,Nov,2025-11,Monday,3,0,1,-817.28
+2025-05-03,Supermarket order,Groceries,723.66,Expense,UPI,,2025,5,May,2025-05,Saturday,3,0,1,-723.66
+2025-11-19,Late night snacks,Food,987.12,Expense,Cash,,2025,11,Nov,2025-11,Wednesday,19,0,1,-987.12
+2025-07-21,Metro recharge,Transport,285.65,Expense,UPI,,2025,7,Jul,2025-07,Monday,21,0,1,-285.65
+2025-01-29,Miscellaneous expense,Other,422.3,Expense,Cash,,2025,1,Jan,2025-01,Wednesday,29,0,1,-422.3
+2025-04-09,Salon visit,Personal Care,619.13,Expense,UPI,,2025,4,Apr,2025-04,Wednesday,9,0,1,-619.13
+2025-03-20,Cab ride,Transport,77.55,Expense,UPI,,2025,3,Mar,2025-03,Thursday,20,0,1,-77.55
+2025-12-30,Food delivery,Food,351.16,Expense,UPI,,2025,12,Dec,2025-12,Tuesday,30,0,1,-351.16
+2025-11-05,Cafe visit,Food,831.71,Expense,UPI,,2025,11,Nov,2025-11,Wednesday,5,0,1,-831.71
+2025-04-19,Cab ride,Transport,327.53,Expense,UPI,,2025,4,Apr,2025-04,Saturday,19,0,1,-327.53
+2025-12-16,Cafe visit,Food,974.32,Expense,Cash,,2025,12,Dec,2025-12,Tuesday,16,0,1,-974.32
+2025-09-26,Food delivery,Food,744.62,Expense,UPI,,2025,9,Sep,2025-09,Friday,26,0,1,-744.62
+2025-10-06,Metro recharge,Transport,170.72,Expense,UPI,,2025,10,Oct,2025-10,Monday,6,0,1,-170.72
+2025-02-25,Toiletries,Personal Care,682.22,Expense,UPI,,2025,2,Feb,2025-02,Tuesday,25,0,1,-682.22
+2025-10-01,Gaming top-up,Entertainment,857.62,Expense,UPI,,2025,10,Oct,2025-10,Wednesday,1,0,1,-857.62
+2025-08-24,Office canteen,Food,488.05,Expense,Cash,,2025,8,Aug,2025-08,Sunday,24,0,1,-488.05
+2025-12-16,Online course,Education,1274.2,Expense,Bank Transfer,,2025,12,Dec,2025-12,Tuesday,16,0,1,-1274.2
+2025-06-30,Metro recharge,Transport,108.81,Expense,UPI,,2025,6,Jun,2025-06,Monday,30,0,1,-108.81
+2025-10-10,Electricity bill,Bills,872.89,Expense,UPI,,2025,10,Oct,2025-10,Friday,10,0,1,-872.89
+2025-06-01,Monthly salary,Salary,68036.0,Income,Bank Transfer,Employer salary credit,2025,6,Jun,2025-06,Sunday,1,1,0,68036.0
+2025-09-16,Lunch order,Food,712.0,Expense,UPI,,2025,9,Sep,2025-09,Tuesday,16,0,1,-712.0
+2025-10-11,Cab ride,Transport,320.63,Expense,UPI,,2025,10,Oct,2025-10,Saturday,11,0,1,-320.63
+2025-03-23,Food delivery,Food,803.24,Expense,Credit Card,,2025,3,Mar,2025-03,Sunday,23,0,1,-803.24
+2025-05-27,Lunch order,Food,484.02,Expense,Credit Card,,2025,5,May,2025-05,Tuesday,27,0,1,-484.02
+2025-11-25,Online course,Education,1330.06,Expense,Credit Card,,2025,11,Nov,2025-11,Tuesday,25,0,1,-1330.06
+2025-08-10,Supermarket order,Groceries,2156.83,Expense,UPI,,2025,8,Aug,2025-08,Sunday,10,0,1,-2156.83
+2025-05-08,Late night snacks,Food,673.7,Expense,Credit Card,,2025,5,May,2025-05,Thursday,8,0,1,-673.7
+2025-11-13,Monthly provisions,Groceries,818.11,Expense,Debit Card,,2025,11,Nov,2025-11,Thursday,13,0,1,-818.11
+2025-06-29,Doctor consultation,Healthcare,2439.95,Expense,UPI,,2025,6,Jun,2025-06,Sunday,29,0,1,-2439.95
+2025-08-07,Bowling with friends,Entertainment,1441.48,Expense,Credit Card,,2025,8,Aug,2025-08,Thursday,7,0,1,-1441.48
+2025-12-07,Late night snacks,Food,640.76,Expense,Cash,,2025,12,Dec,2025-12,Sunday,7,0,1,-640.76
+2025-07-20,Concert pass,Entertainment,1095.64,Expense,UPI,,2025,7,Jul,2025-07,Sunday,20,0,1,-1095.64
+2025-05-04,Bowling with friends,Entertainment,1314.88,Expense,UPI,,2025,5,May,2025-05,Sunday,4,0,1,-1314.88
+2025-06-23,Weekend brunch,Food,653.73,Expense,Cash,,2025,6,Jun,2025-06,Monday,23,0,1,-653.73
+2025-08-26,Food delivery,Food,424.17,Expense,UPI,,2025,8,Aug,2025-08,Tuesday,26,0,1,-424.17
+2025-08-17,Lunch order,Food,718.02,Expense,UPI,,2025,8,Aug,2025-08,Sunday,17,0,1,-718.02
+2025-05-15,Vegetables and fruits,Groceries,1523.9,Expense,UPI,,2025,5,May,2025-05,Thursday,15,0,1,-1523.9
+2025-12-17,Footwear,Shopping,3300.95,Expense,UPI,,2025,12,Dec,2025-12,Wednesday,17,0,1,-3300.95
+2025-11-08,Restaurant dinner,Food,514.27,Expense,UPI,,2025,11,Nov,2025-11,Saturday,8,0,1,-514.27
+2025-09-27,Skincare products,Personal Care,1226.6,Expense,UPI,,2025,9,Sep,2025-09,Saturday,27,0,1,-1226.6
+2025-07-29,Bus ticket,Transport,108.98,Expense,UPI,,2025,7,Jul,2025-07,Tuesday,29,0,1,-108.98
+2025-10-19,Fuel top-up,Transport,335.06,Expense,Cash,,2025,10,Oct,2025-10,Sunday,19,0,1,-335.06
+2025-12-20,Bus ticket,Transport,155.13,Expense,UPI,,2025,12,Dec,2025-12,Saturday,20,0,1,-155.13
+2025-11-02,Footwear,Shopping,3290.28,Expense,UPI,,2025,11,Nov,2025-11,Sunday,2,0,1,-3290.28
+2025-02-23,Internet bill,Bills,521.08,Expense,UPI,,2025,2,Feb,2025-02,Sunday,23,0,1,-521.08
+2025-05-13,Metro recharge,Transport,192.48,Expense,UPI,,2025,5,May,2025-05,Tuesday,13,0,1,-192.48
+2025-03-02,Miscellaneous expense,Other,685.76,Expense,Cash,,2025,3,Mar,2025-03,Sunday,2,0,1,-685.76
+2025-11-01,Monthly salary,Salary,72240.0,Income,Bank Transfer,Employer salary credit,2025,11,Nov,2025-11,Saturday,1,1,0,72240.0
+2025-01-09,Mobile recharge,Bills,1935.38,Expense,UPI,,2025,1,Jan,2025-01,Thursday,9,0,1,-1935.38
+2025-11-06,Food delivery,Food,333.01,Expense,UPI,,2025,11,Nov,2025-11,Thursday,6,0,1,-333.01
+2025-04-23,Office canteen,Food,130.72,Expense,Cash,,2025,4,Apr,2025-04,Wednesday,23,0,1,-130.72
+2025-11-02,Home supplies,Shopping,6252.83,Expense,Credit Card,,2025,11,Nov,2025-11,Sunday,2,0,1,-6252.83
+2025-12-24,Weekend brunch,Food,418.17,Expense,Credit Card,,2025,12,Dec,2025-12,Wednesday,24,0,1,-418.17
+2025-12-01,Internet bill,Bills,675.07,Expense,Debit Card,,2025,12,Dec,2025-12,Monday,1,0,1,-675.07
+2025-02-11,Netflix subscription,Subscriptions,475.15,Expense,Credit Card,,2025,2,Feb,2025-02,Tuesday,11,0,1,-475.15
+2025-05-04,Parking fee,Transport,179.96,Expense,UPI,,2025,5,May,2025-05,Sunday,4,0,1,-179.96
+2025-09-12,Clothes shopping,Shopping,2558.25,Expense,Credit Card,,2025,9,Sep,2025-09,Friday,12,0,1,-2558.25
+2025-11-22,Miscellaneous expense,Other,726.35,Expense,Cash,,2025,11,Nov,2025-11,Saturday,22,0,1,-726.35
+2025-04-07,Home supplies,Shopping,747.76,Expense,UPI,,2025,4,Apr,2025-04,Monday,7,0,1,-747.76
+2025-08-30,Parking fee,Transport,371.28,Expense,Cash,,2025,8,Aug,2025-08,Saturday,30,0,1,-371.28
+2025-08-20,Metro recharge,Transport,219.61,Expense,UPI,,2025,8,Aug,2025-08,Wednesday,20,0,1,-219.61
+2025-12-15,Footwear,Shopping,2766.11,Expense,Credit Card,,2025,12,Dec,2025-12,Monday,15,0,1,-2766.11
+2025-04-21,Train tickets,Travel,3771.36,Expense,Credit Card,,2025,4,Apr,2025-04,Monday,21,0,1,-3771.36
+2025-01-14,Monthly provisions,Groceries,1035.98,Expense,Cash,,2025,1,Jan,2025-01,Tuesday,14,0,1,-1035.98
+2025-12-14,Weekend brunch,Food,606.96,Expense,UPI,,2025,12,Dec,2025-12,Sunday,14,0,1,-606.96
+2025-11-14,Late night snacks,Food,733.32,Expense,UPI,,2025,11,Nov,2025-11,Friday,14,0,1,-733.32
+2025-02-23,Certification exam fee,Education,2582.54,Expense,UPI,,2025,2,Feb,2025-02,Sunday,23,0,1,-2582.54
+2025-08-04,Gaming top-up,Entertainment,473.92,Expense,UPI,,2025,8,Aug,2025-08,Monday,4,0,1,-473.92
+2025-10-25,Cab ride,Transport,216.58,Expense,UPI,,2025,10,Oct,2025-10,Saturday,25,0,1,-216.58
+2025-01-16,Lab tests,Healthcare,3954.41,Expense,Cash,,2025,1,Jan,2025-01,Thursday,16,0,1,-3954.41
+2025-01-10,Parking fee,Transport,275.81,Expense,UPI,,2025,1,Jan,2025-01,Friday,10,0,1,-275.81
+2025-04-22,Cooking gas cylinder,Bills,1652.65,Expense,Bank Transfer,,2025,4,Apr,2025-04,Tuesday,22,0,1,-1652.65
+2025-03-28,Cab ride,Transport,140.72,Expense,Cash,,2025,3,Mar,2025-03,Friday,28,0,1,-140.72
+2025-01-25,Auto fare,Transport,289.08,Expense,UPI,,2025,1,Jan,2025-01,Saturday,25,0,1,-289.08
+2025-12-01,Monthly salary,Salary,71760.0,Income,Bank Transfer,Employer salary credit,2025,12,Dec,2025-12,Monday,1,1,0,71760.0
+2025-05-11,Late night snacks,Food,256.82,Expense,UPI,,2025,5,May,2025-05,Sunday,11,0,1,-256.82
+2025-10-15,Office canteen,Food,1007.02,Expense,UPI,,2025,10,Oct,2025-10,Wednesday,15,0,1,-1007.02
+2025-08-28,Weekend brunch,Food,225.05,Expense,Credit Card,,2025,8,Aug,2025-08,Thursday,28,0,1,-225.05
+2025-06-12,Auto fare,Transport,256.59,Expense,UPI,,2025,6,Jun,2025-06,Thursday,12,0,1,-256.59
+2025-08-19,Salon visit,Personal Care,297.26,Expense,UPI,,2025,8,Aug,2025-08,Tuesday,19,0,1,-297.26
+2025-08-06,Auto fare,Transport,284.88,Expense,UPI,,2025,8,Aug,2025-08,Wednesday,6,0,1,-284.88
+2025-10-18,Cab ride,Transport,136.31,Expense,Cash,,2025,10,Oct,2025-10,Saturday,18,0,1,-136.31
+2025-03-25,Metro recharge,Transport,107.3,Expense,Cash,,2025,3,Mar,2025-03,Tuesday,25,0,1,-107.3
+2025-02-11,Lunch order,Food,188.96,Expense,Cash,,2025,2,Feb,2025-02,Tuesday,11,0,1,-188.96
+2025-09-09,Workshop registration,Education,976.3,Expense,Credit Card,,2025,9,Sep,2025-09,Tuesday,9,0,1,-976.3
+2025-03-30,Parking fee,Transport,76.21,Expense,Cash,,2025,3,Mar,2025-03,Sunday,30,0,1,-76.21
+2025-12-07,Salon visit,Personal Care,1138.5,Expense,UPI,,2025,12,Dec,2025-12,Sunday,7,0,1,-1138.5
+2025-10-26,Lab tests,Healthcare,1308.94,Expense,Credit Card,,2025,10,Oct,2025-10,Sunday,26,0,1,-1308.94
+2025-02-04,Office canteen,Food,726.71,Expense,UPI,,2025,2,Feb,2025-02,Tuesday,4,0,1,-726.71
+2025-01-05,Late night snacks,Food,461.08,Expense,Cash,,2025,1,Jan,2025-01,Sunday,5,0,1,-461.08
+2025-03-09,Weekend trip expenses,Travel,4212.69,Expense,Credit Card,,2025,3,Mar,2025-03,Sunday,9,0,1,-4212.69
+2025-01-03,Bowling with friends,Entertainment,1009.42,Expense,UPI,,2025,1,Jan,2025-01,Friday,3,0,1,-1009.42
+2025-10-27,Lunch order,Food,754.88,Expense,UPI,,2025,10,Oct,2025-10,Monday,27,0,1,-754.88
+2025-08-03,Cafe visit,Food,232.07,Expense,UPI,,2025,8,Aug,2025-08,Sunday,3,0,1,-232.07
+2025-04-27,Auto fare,Transport,240.42,Expense,Cash,,2025,4,Apr,2025-04,Sunday,27,0,1,-240.42
+2025-04-18,Certification exam fee,Education,1511.43,Expense,Credit Card,,2025,4,Apr,2025-04,Friday,18,0,1,-1511.43
+2025-01-23,Repair work,Other,1176.11,Expense,Cash,,2025,1,Jan,2025-01,Thursday,23,0,1,-1176.11
+2025-07-23,Cafe visit,Food,811.7,Expense,Cash,,2025,7,Jul,2025-07,Wednesday,23,0,1,-811.7
+2025-06-14,Metro recharge,Transport,212.68,Expense,UPI,,2025,6,Jun,2025-06,Saturday,14,0,1,-212.68
+2025-05-26,Electricity bill,Bills,1043.21,Expense,UPI,,2025,5,May,2025-05,Monday,26,0,1,-1043.21
+2025-09-30,Home supplies,Shopping,1924.73,Expense,Credit Card,,2025,9,Sep,2025-09,Tuesday,30,0,1,-1924.73
+2025-09-30,Metro recharge,Transport,403.9,Expense,UPI,,2025,9,Sep,2025-09,Tuesday,30,0,1,-403.9
+2025-06-04,House rent,Rent,15391.85,Expense,Bank Transfer,,2025,6,Jun,2025-06,Wednesday,4,0,1,-15391.85
+2025-04-20,Electricity bill,Bills,3154.43,Expense,Debit Card,,2025,4,Apr,2025-04,Sunday,20,0,1,-3154.43
+2025-04-01,Monthly salary,Salary,68202.0,Income,Bank Transfer,Employer salary credit,2025,4,Apr,2025-04,Tuesday,1,1,0,68202.0
+2025-11-18,Parking fee,Transport,184.09,Expense,Cash,,2025,11,Nov,2025-11,Tuesday,18,0,1,-184.09
+2025-08-03,Mobile recharge,Bills,302.24,Expense,UPI,,2025,8,Aug,2025-08,Sunday,3,0,1,-302.24
+2025-10-25,House rent,Rent,15438.98,Expense,Bank Transfer,,2025,10,Oct,2025-10,Saturday,25,0,1,-15438.98
+2025-03-23,Freelance project payment,Freelance,11927.0,Income,Bank Transfer,,2025,3,Mar,2025-03,Sunday,23,1,0,11927.0
+2025-11-29,Electricity bill,Bills,2042.15,Expense,UPI,,2025,11,Nov,2025-11,Saturday,29,0,1,-2042.15
+2025-08-06,Metro recharge,Transport,98.75,Expense,Cash,,2025,8,Aug,2025-08,Wednesday,6,0,1,-98.75
+2025-01-25,Freelance project payment,Freelance,8330.0,Income,Bank Transfer,,2025,1,Jan,2025-01,Saturday,25,1,0,8330.0
+2025-12-01,Cab ride,Transport,55.33,Expense,UPI,,2025,12,Dec,2025-12,Monday,1,0,1,-55.33
+2025-11-03,Cab ride,Transport,190.83,Expense,Cash,,2025,11,Nov,2025-11,Monday,3,0,1,-190.83
+2025-02-13,Metro recharge,Transport,340.76,Expense,UPI,,2025,2,Feb,2025-02,Thursday,13,0,1,-340.76
+2025-04-08,Home supplies,Shopping,4409.46,Expense,UPI,,2025,4,Apr,2025-04,Tuesday,8,0,1,-4409.46
+2025-01-29,Fuel top-up,Transport,302.89,Expense,UPI,,2025,1,Jan,2025-01,Wednesday,29,0,1,-302.89
+2025-10-13,Electricity bill,Bills,805.95,Expense,Bank Transfer,,2025,10,Oct,2025-10,Monday,13,0,1,-805.95
+2025-09-22,Monthly provisions,Groceries,1069.83,Expense,UPI,,2025,9,Sep,2025-09,Monday,22,0,1,-1069.83
+2025-09-13,Auto fare,Transport,44.0,Expense,UPI,,2025,9,Sep,2025-09,Saturday,13,0,1,-44.0
+2025-07-08,Gym membership,Personal Care,1059.35,Expense,Credit Card,,2025,7,Jul,2025-07,Tuesday,8,0,1,-1059.35
+2025-02-12,Bowling with friends,Entertainment,631.55,Expense,UPI,,2025,2,Feb,2025-02,Wednesday,12,0,1,-631.55
+2025-07-23,Weekend brunch,Food,491.52,Expense,UPI,,2025,7,Jul,2025-07,Wednesday,23,0,1,-491.52
+2025-11-08,Mobile recharge,Bills,1007.4,Expense,Bank Transfer,,2025,11,Nov,2025-11,Saturday,8,0,1,-1007.4
+2025-07-21,Fuel top-up,Transport,80.45,Expense,UPI,,2025,7,Jul,2025-07,Monday,21,0,1,-80.45
+2025-05-22,Auto fare,Transport,110.74,Expense,UPI,,2025,5,May,2025-05,Thursday,22,0,1,-110.74
+2025-01-11,Food delivery,Food,490.63,Expense,Cash,,2025,1,Jan,2025-01,Saturday,11,0,1,-490.63
+2025-06-14,Netflix subscription,Subscriptions,208.59,Expense,Credit Card,,2025,6,Jun,2025-06,Saturday,14,0,1,-208.59
+2025-12-03,Street food,Food,719.86,Expense,UPI,,2025,12,Dec,2025-12,Wednesday,3,0,1,-719.86
+2025-08-15,Office canteen,Food,388.57,Expense,UPI,,2025,8,Aug,2025-08,Friday,15,0,1,-388.57
+2025-06-21,Cafe visit,Food,649.81,Expense,UPI,,2025,6,Jun,2025-06,Saturday,21,0,1,-649.81
+2025-04-08,Supermarket order,Groceries,1829.76,Expense,Debit Card,,2025,4,Apr,2025-04,Tuesday,8,0,1,-1829.76
+2025-10-04,Restaurant dinner,Food,628.27,Expense,UPI,,2025,10,Oct,2025-10,Saturday,4,0,1,-628.27
+2025-12-03,Repair work,Other,461.05,Expense,UPI,,2025,12,Dec,2025-12,Wednesday,3,0,1,-461.05
+2025-10-05,Cab ride,Transport,304.96,Expense,UPI,,2025,10,Oct,2025-10,Sunday,5,0,1,-304.96
+2025-05-04,Cab ride,Transport,366.48,Expense,UPI,,2025,5,May,2025-05,Sunday,4,0,1,-366.48
+2025-11-10,Mobile recharge,Bills,1795.03,Expense,UPI,,2025,11,Nov,2025-11,Monday,10,0,1,-1795.03
+2025-11-09,Bus ticket,Transport,337.24,Expense,UPI,,2025,11,Nov,2025-11,Sunday,9,0,1,-337.24
+2025-04-13,Parking fee,Transport,226.87,Expense,UPI,,2025,4,Apr,2025-04,Sunday,13,0,1,-226.87
+2025-10-16,Festival bonus,Other Income,11979.0,Income,Bank Transfer,,2025,10,Oct,2025-10,Thursday,16,1,0,11979.0
+2025-10-14,Cooking gas cylinder,Bills,936.23,Expense,UPI,,2025,10,Oct,2025-10,Tuesday,14,0,1,-936.23
+2025-02-15,Grocery shopping,Groceries,654.52,Expense,UPI,,2025,2,Feb,2025-02,Saturday,15,0,1,-654.52
+2025-10-01,Monthly salary,Salary,71695.0,Income,Bank Transfer,Employer salary credit,2025,10,Oct,2025-10,Wednesday,1,1,0,71695.0
+2025-11-20,Metro recharge,Transport,214.83,Expense,Cash,,2025,11,Nov,2025-11,Thursday,20,0,1,-214.83
+2025-05-20,Electronics purchase,Shopping,1390.72,Expense,UPI,,2025,5,May,2025-05,Tuesday,20,0,1,-1390.72
+2025-01-15,Bus ticket,Transport,250.44,Expense,Cash,,2025,1,Jan,2025-01,Wednesday,15,0,1,-250.44
+2025-06-27,Netflix subscription,Subscriptions,647.6,Expense,Credit Card,,2025,6,Jun,2025-06,Friday,27,0,1,-647.6
+2025-09-03,Cooking gas cylinder,Bills,1423.29,Expense,Bank Transfer,,2025,9,Sep,2025-09,Wednesday,3,0,1,-1423.29
+2025-03-07,Repair work,Other,901.44,Expense,UPI,,2025,3,Mar,2025-03,Friday,7,0,1,-901.44
+2025-06-16,Late night snacks,Food,417.81,Expense,UPI,,2025,6,Jun,2025-06,Monday,16,0,1,-417.81
+2025-04-16,Cab ride,Transport,237.25,Expense,UPI,,2025,4,Apr,2025-04,Wednesday,16,0,1,-237.25
+2025-08-13,Cafe visit,Food,658.59,Expense,UPI,,2025,8,Aug,2025-08,Wednesday,13,0,1,-658.59
+2025-08-24,Netflix subscription,Subscriptions,676.47,Expense,Credit Card,,2025,8,Aug,2025-08,Sunday,24,0,1,-676.47
+2025-10-25,Food delivery,Food,562.33,Expense,UPI,,2025,10,Oct,2025-10,Saturday,25,0,1,-562.33
+2025-07-01,Cab ride,Transport,157.35,Expense,UPI,,2025,7,Jul,2025-07,Tuesday,1,0,1,-157.35
+2025-06-06,Gift purchase,Shopping,1484.61,Expense,Credit Card,,2025,6,Jun,2025-06,Friday,6,0,1,-1484.61
+2025-03-22,Fuel top-up,Transport,34.8,Expense,UPI,,2025,3,Mar,2025-03,Saturday,22,0,1,-34.8
+2025-02-24,Hotel stay,Travel,2306.98,Expense,Credit Card,,2025,2,Feb,2025-02,Monday,24,0,1,-2306.98
+2025-08-04,Grocery shopping,Groceries,1305.45,Expense,Debit Card,,2025,8,Aug,2025-08,Monday,4,0,1,-1305.45
+2025-02-26,Gift purchase,Shopping,890.89,Expense,Credit Card,,2025,2,Feb,2025-02,Wednesday,26,0,1,-890.89
+2025-09-01,Cooking gas cylinder,Bills,425.63,Expense,UPI,,2025,9,Sep,2025-09,Monday,1,0,1,-425.63
+2025-07-05,Weekend brunch,Food,406.84,Expense,UPI,,2025,7,Jul,2025-07,Saturday,5,0,1,-406.84
+2025-04-08,Doctor consultation,Healthcare,2902.87,Expense,Credit Card,,2025,4,Apr,2025-04,Tuesday,8,0,1,-2902.87
+2025-09-07,Amusement park entry,Entertainment,1456.47,Expense,Credit Card,,2025,9,Sep,2025-09,Sunday,7,0,1,-1456.47
+2025-03-07,Office canteen,Food,685.25,Expense,UPI,,2025,3,Mar,2025-03,Friday,7,0,1,-685.25
+2025-12-21,Fuel top-up,Transport,236.13,Expense,UPI,,2025,12,Dec,2025-12,Sunday,21,0,1,-236.13
+2025-01-05,Bus ticket,Transport,74.67,Expense,UPI,,2025,1,Jan,2025-01,Sunday,5,0,1,-74.67
+2025-02-23,Late night snacks,Food,642.25,Expense,Cash,,2025,2,Feb,2025-02,Sunday,23,0,1,-642.25
+2025-03-30,House rent,Rent,15221.37,Expense,Bank Transfer,,2025,3,Mar,2025-03,Sunday,30,0,1,-15221.37
+2025-06-06,Grocery shopping,Groceries,1897.05,Expense,UPI,,2025,6,Jun,2025-06,Friday,6,0,1,-1897.05
+2025-09-29,Cafe visit,Food,694.25,Expense,Credit Card,,2025,9,Sep,2025-09,Monday,29,0,1,-694.25
+2025-02-14,Gym membership,Personal Care,629.42,Expense,UPI,,2025,2,Feb,2025-02,Friday,14,0,1,-629.42

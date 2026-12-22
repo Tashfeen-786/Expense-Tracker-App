@@ -1,0 +1,217 @@
+/* ==========================================================================
+   Expense Tracker App - custom styling
+   A polished personal-finance look: soft cards, consistent accent colors,
+   readable typography. Loaded once via components.ui.apply_custom_css().
+   ========================================================================== */
+
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1e40af;
+  --income: #16a34a;
+  --expense: #dc2626;
+  --warning: #d97706;
+  --ink: #0f172a;
+  --muted: #64748b;
+  --card-border: #e2e8f0;
+}
+
+/* Global typography ------------------------------------------------------ */
+html, body, [class*="css"] {
+  font-family: "Segoe UI", "Inter", system-ui, -apple-system, sans-serif;
+}
+
+#MainMenu { visibility: hidden; }
+footer { visibility: hidden; }
+/* Hide Streamlit chrome for a clean product look (keep status widget for
+   loading states; it auto-hides when idle) */
+.stDeployButton, [data-testid="stToolbar"], [data-testid="stDecoration"],
+#stDecoration, [data-testid="stDecorationContainer"],
+[data-testid="stHeader"] { display: none !important; }
+
+/* Main area breathing room ----------------------------------------------- */
+.block-container {
+  padding-top: 1.6rem !important;
+  padding-bottom: 2.5rem !important;
+  max-width: 1200px;
+}
+
+h1.app-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.2rem;
+}
+
+.app-subtitle {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.4rem;
+}
+
+/* KPI cards --------------------------------------------------------------- */
+.kpi-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.kpi-card {
+  flex: 1 1 200px;
+  min-width: 180px;
+  background: #ffffff;
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  border-top: 4px solid var(--primary);
+}
+
+.kpi-card.kpi-income  { border-top-color: var(--income); }
+.kpi-card.kpi-expense { border-top-color: var(--expense); }
+.kpi-card.kpi-net     { border-top-color: var(--primary); }
+.kpi-card.kpi-rate    { border-top-color: #7c3aed; }
+.kpi-card.kpi-warning { border-top-color: var(--warning); }
+
+.kpi-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.kpi-value {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.15;
+}
+
+.kpi-value.income  { color: var(--income); }
+.kpi-value.expense { color: var(--expense); }
+
+.kpi-foot {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* Insight cards ----------------------------------------------------------- */
+.insight-card {
+  background: #ffffff;
+  border: 1px solid var(--card-border);
+  border-left: 5px solid var(--primary);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+}
+.insight-card.tone-positive { border-left-color: var(--income); }
+.insight-card.tone-neutral  { border-left-color: var(--primary); }
+.insight-card.tone-warning  { border-left-color: var(--warning); }
+.insight-card.tone-alert    { border-left-color: var(--expense); }
+
+.insight-title {
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--ink);
+}
+.insight-detail {
+  font-size: 0.9rem;
+  color: #334155;
+  margin-top: 3px;
+}
+.insight-basis {
+  font-size: 0.76rem;
+  color: var(--muted);
+  margin-top: 5px;
+  font-style: italic;
+}
+
+/* Status chips ------------------------------------------------------------ */
+.chip {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+.chip.on-track   { background: #dcfce7; color: #166534; }
+.chip.approaching{ background: #fef3c7; color: #92400e; }
+.chip.nearly     { background: #ffedd5; color: #9a3412; }
+.chip.exceeded   { background: #fee2e2; color: #991b1b; }
+.chip.nodata     { background: #e2e8f0; color: #475569; }
+
+/* Info / warning notes ----------------------------------------------------- */
+.note-box {
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 0.86rem;
+  margin: 6px 0 12px 0;
+  border: 1px solid;
+}
+.note-info    { background: #eff6ff; border-color: #bfdbfe; color: #1e40af; }
+.note-warn    { background: #fffbeb; border-color: #fde68a; color: #92400e; }
+.note-danger  { background: #fef2f2; border-color: #fecaca; color: #991b1b; }
+.note-success { background: #f0fdf4; border-color: #bbf7d0; color: #166534; }
+
+/* Section headers ----------------------------------------------------------- */
+.section-header {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 1.2rem 0 0.4rem 0;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #eef2f7;
+}
+
+/* Footer -------------------------------------------------------------------- */
+.app-footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.82rem;
+  padding: 14px 0 4px 0;
+  border-top: 1px solid var(--card-border);
+  margin-top: 2rem;
+}
+
+/* Sidebar polish ------------------------------------------------------------- */
+[data-testid="stSidebar"] {
+  background: #0f172a;
+}
+[data-testid="stSidebar"] * {
+  color: #e2e8f0 !important;
+}
+[data-testid="stSidebar"] .kpi-label { color: #94a3b8 !important; }
+
+/* Dataframe / tables ----------------------------------------------------------- */
+[data-testid="stDataFrame"] {
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Login screen ------------------------------------------------------------------ */
+.auth-hero {
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 60%, #0ea5e9 100%);
+  border-radius: 18px;
+  padding: 34px 30px;
+  color: white;
+  text-align: center;
+  margin-bottom: 18px;
+}
+.auth-hero h1 { color: white; font-size: 2rem; margin: 0; }
+.auth-hero p  { color: #dbeafe; margin-top: 8px; font-size: 0.98rem; }
+
+.auth-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.16);
+  border: 1px solid rgba(255,255,255,0.35);
+  color: #eff6ff;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  margin-top: 12px;
+}

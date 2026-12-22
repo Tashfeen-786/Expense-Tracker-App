@@ -1,0 +1,6 @@
+month_label,category,budget_amount,spent,remaining,percent_used,status
+Dec 2025,All Categories,65000.0,79488.4,-14488.4,122.3,Exceeded
+Dec 2025,Entertainment,3500.0,6120.15,-2620.15,174.9,Exceeded
+Dec 2025,Food,7000.0,12542.45,-5542.45,179.2,Exceeded
+Dec 2025,Shopping,9000.0,19126.1,-10126.1,212.5,Exceeded
+Dec 2025,Transport,4000.0,3604.07,395.93,90.1,Approaching

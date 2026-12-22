@@ -1,0 +1,37 @@
+============================================================
+EXPENSE TRACKER APP - TRANSACTION SUMMARY
+============================================================
+Generated on : 21 Dec 2026 20:17
+Period       : 01 Jan 2025 – 31 Dec 2025
+
+Transactions : 655
+  Income     : 24 (₹9,23,377)
+  Expense    : 631 (₹7,25,169)
+
+Total Income      : ₹9,23,377
+Total Expenses    : ₹7,25,169
+Net Cash Flow     : ₹1,98,208
+Savings Rate      : 21.5%
+
+Note: Net cash flow is a period calculation, not a bank balance.
+
+------------------------------------------------------------
+CATEGORY-WISE EXPENSES
+------------------------------------------------------------
+  Rent               ₹1,81,006  (25.0%)  12 txn
+  Shopping             ₹99,668  (13.7%)  34 txn
+  Food                 ₹89,481  (12.3%)  157 txn
+  Bills                ₹65,831  (9.1%)  42 txn
+  Groceries            ₹64,402  (8.9%)  50 txn
+  Entertainment        ₹44,867  (6.2%)  47 txn
+  Transport            ₹38,681  (5.3%)  176 txn
+  Healthcare           ₹35,721  (4.9%)  16 txn
+  Education            ₹35,223  (4.9%)  19 txn
+  Travel               ₹28,489  (3.9%)  5 txn
+  Personal Care        ₹16,061  (2.2%)  24 txn
+  Subscriptions        ₹14,999  (2.1%)  36 txn
+  Other                ₹10,741  (1.5%)  13 txn
+
+------------------------------------------------------------
+Developed by Mohammad Tashfeen
+============================================================

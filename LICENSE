@@ -1,0 +1,52 @@
+Expense Tracker App using Data Science
+Copyright (c) 2026 Mohammad Tashfeen. All Rights Reserved.
+
+Developed by Mohammad Tashfeen.
+
+1. OWNERSHIP
+   This software, its source code, documentation, generated presentation
+   materials and associated assets ("the Software") are the intellectual
+   property of Mohammad Tashfeen ("the Author"). All rights not expressly
+   granted in this licence are reserved.
+
+2. PERMITTED USE
+   Permission is granted to use, run and demonstrate the Software for
+   PERSONAL, EDUCATIONAL and PORTFOLIO purposes, including:
+   - running the application locally for learning and demonstration;
+   - presenting the project in interviews, classrooms and coursework;
+   - publishing the repository on a personal GitHub/GitLab profile with
+     visible attribution to the Author.
+
+3. RESTRICTIONS
+   You may NOT, without the prior written permission of the Author:
+   - sell, sublicense or commercially redistribute the Software;
+   - remove, obscure or replace the author credit
+     ("Developed by Mohammad Tashfeen") from the Software or its docs;
+   - present the Software as your own original work in job applications,
+     publications or commercial products;
+   - use the Software to process real banking credentials, card numbers,
+     CVVs, PINs, OTPs or banking passwords.
+
+4. DATA AND SECURITY
+   The Software stores all data locally (SQLite). The bundled sample
+   dataset is synthetic and is provided for demonstration only. It does
+   not represent any real person's financial records. The Author accepts
+   no liability for data loss or damages arising from use of the
+   Software. This application is an educational project, NOT a regulated
+   banking product, and offers no bank-grade security certification.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+6. FINANCIAL DISCLAIMER
+   All financial figures, insights, budgets and recommendations produced
+   by the Software are informational calculations derived from user data.
+   They are NOT professional financial advice.
+
+Contact: via the Author's GitHub profile repository
+"Expense-Tracker-App-using-Data-Science".
