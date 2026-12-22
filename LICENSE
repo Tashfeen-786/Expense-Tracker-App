@@ -1,52 +1,48 @@
-Expense Tracker App using Data Science
-Copyright (c) 2026 Mohammad Tashfeen. All Rights Reserved.
+Copyright (c) 2026 Mohammad Tashfeen
+All Rights Reserved.
 
-Developed by Mohammad Tashfeen.
+OWNERSHIP
 
-1. OWNERSHIP
-   This software, its source code, documentation, generated presentation
-   materials and associated assets ("the Software") are the intellectual
-   property of Mohammad Tashfeen ("the Author"). All rights not expressly
-   granted in this licence are reserved.
+This repository and its original contents, including source code, project files,
+documentation, written materials, designs, graphics, screenshots, visualizations,
+and other original assets, are protected by applicable copyright and intellectual
+property laws. All rights in those original materials are reserved by the
+copyright holder, Mohammad Tashfeen.
 
-2. PERMITTED USE
-   Permission is granted to use, run and demonstrate the Software for
-   PERSONAL, EDUCATIONAL and PORTFOLIO purposes, including:
-   - running the application locally for learning and demonstration;
-   - presenting the project in interviews, classrooms and coursework;
-   - publishing the repository on a personal GitHub/GitLab profile with
-     visible attribution to the Author.
+RESTRICTIONS
 
-3. RESTRICTIONS
-   You may NOT, without the prior written permission of the Author:
-   - sell, sublicense or commercially redistribute the Software;
-   - remove, obscure or replace the author credit
-     ("Developed by Mohammad Tashfeen") from the Software or its docs;
-   - present the Software as your own original work in job applications,
-     publications or commercial products;
-   - use the Software to process real banking credentials, card numbers,
-     CVVs, PINs, OTPs or banking passwords.
+No permission or license is granted to any person to copy, reproduce, modify,
+adapt, translate, create derivative works from, publish, distribute, sublicense,
+sell, commercially exploit, or otherwise reuse any original part of this
+repository without prior express written permission from the copyright holder,
+except where such use is expressly permitted by applicable law.
 
-4. DATA AND SECURITY
-   The Software stores all data locally (SQLite). The bundled sample
-   dataset is synthetic and is provided for demonstration only. It does
-   not represent any real person's financial records. The Author accepts
-   no liability for data loss or damages arising from use of the
-   Software. This application is an educational project, NOT a regulated
-   banking product, and offers no bank-grade security certification.
+Viewing this public repository on GitHub is permitted through GitHub's service.
+GitHub's Terms of Service also provide users certain platform-level rights to
+view and fork public repositories using GitHub functionality. Nothing in this
+notice attempts to remove rights that GitHub grants under its Terms of Service.
+Those platform permissions do not grant a separate license from the copyright
+holder for independent external reuse, republishing, modification, or commercial
+exploitation.
 
-5. NO WARRANTY
-   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-   NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
-   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
-   CONNECTION WITH THE SOFTWARE OR ITS USE.
+THIRD-PARTY MATERIALS
 
-6. FINANCIAL DISCLAIMER
-   All financial figures, insights, budgets and recommendations produced
-   by the Software are informational calculations derived from user data.
-   They are NOT professional financial advice.
+This notice applies only to original material owned by the copyright holder.
+Third-party software, libraries, datasets, trademarks, images, fonts, and other
+materials owned by others remain subject to their respective licenses and terms.
+No ownership of third-party material is claimed by this notice.
 
-Contact: via the Author's GitHub profile repository
-"Expense-Tracker-App-using-Data-Science".
+NO WARRANTY
+
+The original materials are provided "AS IS", without warranty of any kind,
+express or implied, to the extent permitted by applicable law.
+
+PERMISSION REQUESTS
+
+For written permission to reuse, adapt, publish, or commercially use original
+material covered by this notice, contact the copyright holder through the
+professional contact links on:
+https://github.com/Tashfeen-786
+
+This license notice does not replace or override applicable law or any rights
+that cannot legally be waived or restricted.
